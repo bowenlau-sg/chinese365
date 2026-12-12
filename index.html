@@ -139,17 +139,21 @@
 
       <!-- Step Tabs -->
       <div class="max-w-4xl mx-auto px-4 sm:px-6 pb-3 flex items-center gap-2 overflow-x-auto">
-        <button id="tabBtnQuiz" type="button" class="tab-btn-active flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition">
+        <button id="tabBtnLearn" type="button" class="tab-btn-active flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          <span>1. 視覺化深度教學</span>
+        </button>
+        <button id="tabBtnQuiz" type="button" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-slate-600 bg-slate-100 hover:bg-slate-200 whitespace-nowrap transition">
           <i data-lucide="ear" class="w-4 h-4"></i>
-          <span>1. 最小對立組聽辨</span>
+          <span>2. 聽辨盲測 (20題)</span>
         </button>
         <button id="tabBtnMouth" type="button" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-slate-600 bg-slate-100 hover:bg-slate-200 whitespace-nowrap transition">
           <i data-lucide="smile" class="w-4 h-4"></i>
-          <span>2. 口型與舌位動畫</span>
+          <span>3. 口型與舌位動畫</span>
         </button>
         <button id="tabBtnRecord" type="button" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-slate-600 bg-slate-100 hover:bg-slate-200 whitespace-nowrap transition">
           <i data-lucide="mic" class="w-4 h-4"></i>
-          <span>3. 錄音回放對比</span>
+          <span>4. 錄音回放對比</span>
         </button>
       </div>
     </header>
@@ -164,8 +168,20 @@
 
     <main class="max-w-4xl mx-auto px-4 sm:px-6 mt-6 space-y-6">
 
+      <!-- SECTION 0: VISUAL LAB & DEEP LECTURE -->
+      <section id="panelLearn" class="space-y-5">
+        <div id="visualLabContainer" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6"></div>
+        <div id="deepDiveContainer" class="space-y-4"></div>
+        <div id="contrastPairsContainer" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6"></div>
+        <div class="flex justify-end">
+          <button id="learnGoQuizBtn" type="button" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition">
+            <span>學完講義！去挑戰 20 題聽辨盲測 →</span>
+          </button>
+        </div>
+      </section>
+
       <!-- SECTION 1: MINIMAL PAIR LISTENING QUIZ -->
-      <section id="panelQuiz" class="space-y-5">
+      <section id="panelQuiz" class="hidden space-y-5">
         <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
             <div>
@@ -174,11 +190,14 @@
             </div>
             <div class="flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2">
               <span class="text-xs text-slate-500">進度</span>
-              <span id="quizProgressText" class="text-sm font-bold text-indigo-600">1 / 4</span>
+              <span id="quizProgressText" class="text-sm font-bold text-indigo-600">1 / 20</span>
               <span class="text-slate-300">|</span>
               <span class="text-xs text-slate-500">答對</span>
               <span id="quizScoreText" class="text-sm font-bold text-emerald-600">0</span>
             </div>
+          </div>
+          <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden mb-5">
+            <div id="quizProgressBar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 5%"></div>
           </div>
 
           <div class="bg-gradient-to-br from-indigo-50 to-slate-50 border border-indigo-100 rounded-2xl p-6 text-center mb-6">
@@ -418,7 +437,7 @@
       favoriteDays: [],
       currentDayId: null,
       lesson: null,
-      activeTab: 'quiz',
+      activeTab: 'learn',
       speechRate: 1.0,
       quizIndex: 0,
       quizScore: 0,
@@ -726,10 +745,12 @@
         document.getElementById('mouthFlatBtn').textContent = data.mouthGuide.flat.btnLabel;
         document.getElementById('mouthRetroBtn').textContent = data.mouthGuide.retro.btnLabel;
 
+        renderLearnTab();
         renderQuizQuestion();
         renderMouthMode('flat');
         renderPhrases();
         updateActivePhrase();
+        switchTab('learn');
       };
 
       if (window.CHINESE365_LESSONS[dayId]) {
@@ -746,6 +767,7 @@
     function switchTab(tab) {
       state.activeTab = tab;
       const map = {
+        learn: { btn: 'tabBtnLearn', panel: 'panelLearn' },
         quiz: { btn: 'tabBtnQuiz', panel: 'panelQuiz' },
         mouth: { btn: 'tabBtnMouth', panel: 'panelMouth' },
         record: { btn: 'tabBtnRecord', panel: 'panelRecord' }
@@ -768,9 +790,14 @@
       }
     }
 
+    document.getElementById('tabBtnLearn').addEventListener('click', () => switchTab('learn'));
     document.getElementById('tabBtnQuiz').addEventListener('click', () => switchTab('quiz'));
     document.getElementById('tabBtnMouth').addEventListener('click', () => switchTab('mouth'));
     document.getElementById('tabBtnRecord').addEventListener('click', () => switchTab('record'));
+    document.getElementById('learnGoQuizBtn').addEventListener('click', () => {
+      switchTab('quiz');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
 
     document.getElementById('speedSlowBtn').addEventListener('click', () => {
       state.speechRate = 0.7;
@@ -783,6 +810,275 @@
       document.getElementById('speedSlowBtn').className = 'px-2.5 py-1 text-xs font-medium rounded-md text-slate-600 hover:text-slate-900 transition';
     });
 
+
+    // ==================== VISUAL LAB & DEEP LECTURE ====================
+    function renderLearnTab() {
+      const lesson = state.lesson;
+      if (!lesson) return;
+      renderVisualLab(lesson.visualLab);
+      renderDeepDive(lesson.deepDive || []);
+      renderContrastPairs(lesson.contrastPairs || []);
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderVisualLab(lab) {
+      const el = document.getElementById('visualLabContainer');
+      if (!el) return;
+      if (!lab || !lab.items || !lab.items.length) {
+        el.classList.add('hidden');
+        return;
+      }
+      el.classList.remove('hidden');
+
+      let svgHtml = '';
+      if (lab.type === 'tone_chart') {
+        svgHtml = `
+          <svg id="visLabSvg" viewBox="0 0 300 200" class="w-full max-w-md mx-auto h-auto bg-slate-50 rounded-2xl border border-slate-200 p-2">
+            ${[5,4,3,2,1].map((lv, idx) => {
+              const y = 35 + idx * 35;
+              return `<line x1="30" y1="${y}" x2="275" y2="${y}" stroke="#e2e8f0" stroke-dasharray="4 4" stroke-width="1.2" />
+                      <text x="14" y="${y + 4}" font-size="11" font-weight="700" fill="#64748b">${lv}</text>`;
+            }).join('')}
+            <text x="10" y="18" font-size="10" font-weight="700" fill="#94a3b8">五度音高</text>
+            ${lab.items.map((it, i) => `
+              <path id="visCurve_${i}" d="${it.curve}" fill="none" stroke="${it.color}" stroke-width="${i === 0 ? 4.5 : 2.5}" stroke-linecap="round" opacity="${i === 0 ? 1 : 0.28}" style="transition: all 0.3s ease;" />
+            `).join('')}
+            <circle id="visPitchDot" cx="40" cy="35" r="7" fill="${lab.items[0].color}" stroke="#ffffff" stroke-width="2" />
+          </svg>
+        `;
+      } else if (lab.type === 'vowel_map') {
+        svgHtml = `
+          <svg id="visLabSvg" viewBox="0 0 300 200" class="w-full max-w-md mx-auto h-auto bg-slate-50 rounded-2xl border border-slate-200 p-2">
+            <polygon points="55,45 255,45 235,175 110,175" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 3" />
+            <text x="55" y="30" font-size="10" font-weight="700" fill="#64748b">前舌位（展唇/撮口）</text>
+            <text x="200" y="30" font-size="10" font-weight="700" fill="#64748b">後舌位（喉根）</text>
+            <text x="14" y="55" font-size="10" fill="#94a3b8">高</text>
+            <text x="14" y="115" font-size="10" fill="#94a3b8">中</text>
+            <text x="14" y="175" font-size="10" fill="#94a3b8">低</text>
+            ${lab.items.map((it, i) => `
+              <g class="cursor-pointer" data-vis-idx="${i}">
+                <circle id="visNode_${i}" cx="${it.x}" cy="${it.y}" r="${i === 0 ? 14 : 10}" fill="${it.color}" opacity="${i === 0 ? 0.95 : 0.4}" stroke="#ffffff" stroke-width="2.5" style="transition: all 0.25s ease;" />
+                <text x="${it.x}" y="${it.y - 17}" text-anchor="middle" font-size="10" font-weight="700" fill="#1e293b">${it.label.split('（')[0]}</text>
+              </g>
+            `).join('')}
+          </svg>
+        `;
+      } else {
+        svgHtml = `
+          <div class="bg-slate-50 rounded-2xl border border-slate-200 p-4 flex flex-col items-center justify-center space-y-3">
+            <svg id="visLabSvg" viewBox="0 0 300 175" class="w-full max-w-md h-auto">
+              <path d="M 55 72 Q 85 32, 165 30 Q 245 32, 268 85 L 268 155" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" />
+              <path d="M 55 118 Q 85 138, 175 142 L 235 148" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" />
+              <path d="M 65 70 L 72 90 L 78 69" fill="#fff" stroke="#64748b" stroke-width="2" />
+              <path d="M 68 122 L 75 102 L 82 122" fill="#fff" stroke="#64748b" stroke-width="2" />
+              <!-- Tissue Test Strip in front of lips -->
+              <text x="18" y="42" font-size="10" font-weight="700" fill="#64748b">紙巾測試</text>
+              <line x1="34" y1="50" x2="34" y2="58" stroke="#475569" stroke-width="2" />
+              <path id="visTissueStrip" d="M 34 56 Q 34 92, 34 128" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" style="transition: all 0.35s ease;" />
+              <circle id="visZoneDot" cx="105" cy="65" r="9" fill="${lab.items[0].color}" opacity="0.9" />
+              <text id="visZoneLabel" x="122" y="68" font-size="11" font-weight="700" fill="#0f172a">${lab.items[0].zone || ''}</text>
+            </svg>
+            <div id="visAspirateBadge" class="text-xs font-semibold px-3 py-1 rounded-full bg-sky-100 text-sky-800">
+              ${lab.items[0].aspirated ? '💨 強送氣：口前紙巾明顯吹起！' : '🫧 不送氣 / 擦音：紙巾平穩微動'}
+            </div>
+          </div>
+        `;
+      }
+
+      el.innerHTML = `
+        <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
+          <div>
+            <span class="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700 mb-1.5">✨ 視覺化互動圖解</span>
+            <h2 class="text-lg font-bold text-slate-900">${lab.title}</h2>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">${lab.subtitle}</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 items-center">
+          <div>${svgHtml}</div>
+          <div class="space-y-3">
+            <div class="grid grid-cols-2 gap-2" id="visLabBtns">
+              ${lab.items.map((it, idx) => `
+                <button type="button" data-vis-idx="${idx}" class="vis-item-btn text-left p-2.5 rounded-xl border-2 transition ${idx === 0 ? 'border-indigo-600 bg-indigo-50/70' : 'border-slate-200 bg-white hover:border-slate-300'}">
+                  <div class="flex items-center justify-between gap-1">
+                    <span class="text-xs font-bold text-slate-900 truncate">${it.label.split('（')[0]}</span>
+                    <i data-lucide="volume-2" class="w-3.5 h-3.5 text-indigo-600 shrink-0"></i>
+                  </div>
+                  <div class="text-[11px] text-indigo-700 font-semibold mt-0.5 truncate">${it.pinyin}</div>
+                </button>
+              `).join('')}
+            </div>
+            <div id="visDetailCard" class="rounded-2xl bg-slate-50 border border-slate-200 p-4 space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span id="visDetailTitle" class="font-bold text-sm text-slate-900">${lab.items[0].label}</span>
+                <span id="visDetailMeta" class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-800">${lab.items[0].level || lab.items[0].lip || lab.items[0].zone || ''}</span>
+              </div>
+              <p id="visDetailDesc" class="text-xs sm:text-sm text-slate-700 leading-relaxed">${lab.items[0].desc}</p>
+              <div class="rounded-xl bg-amber-50 border border-amber-200 p-2.5 text-xs text-amber-900 leading-relaxed">
+                <strong>粵普對照：</strong><span id="visDetailCanto">${lab.items[0].cantoneseContrast}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      const selectVisItem = (idx, shouldPlay = true) => {
+        const it = lab.items[idx];
+        if (!it) return;
+        el.querySelectorAll('.vis-item-btn').forEach((b, bi) => {
+          b.className = `vis-item-btn text-left p-2.5 rounded-xl border-2 transition ${bi === idx ? 'border-indigo-600 bg-indigo-50/70' : 'border-slate-200 bg-white hover:border-slate-300'}`;
+        });
+        document.getElementById('visDetailTitle').textContent = it.label;
+        document.getElementById('visDetailMeta').textContent = it.level || it.lip || it.zone || '';
+        document.getElementById('visDetailDesc').textContent = it.desc;
+        document.getElementById('visDetailCanto').textContent = it.cantoneseContrast;
+
+        if (lab.type === 'tone_chart') {
+          lab.items.forEach((_, ci) => {
+            const p = document.getElementById(`visCurve_${ci}`);
+            if (p) {
+              p.setAttribute('stroke-width', ci === idx ? '4.5' : '2.2');
+              p.setAttribute('opacity', ci === idx ? '1' : '0.22');
+            }
+          });
+          const activePath = document.getElementById(`visCurve_${idx}`);
+          const dot = document.getElementById('visPitchDot');
+          if (activePath && dot && activePath.getTotalLength) {
+            dot.setAttribute('fill', it.color);
+            const totalLen = activePath.getTotalLength();
+            let start = null;
+            const step = (ts) => {
+              if (!start) start = ts;
+              const prog = Math.min(1, (ts - start) / 700);
+              const pt = activePath.getPointAtLength(prog * totalLen);
+              dot.setAttribute('cx', pt.x);
+              dot.setAttribute('cy', pt.y);
+              if (prog < 1) requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+          }
+        } else if (lab.type === 'vowel_map') {
+          lab.items.forEach((_, ci) => {
+            const n = document.getElementById(`visNode_${ci}`);
+            if (n) {
+              n.setAttribute('r', ci === idx ? '15' : '10');
+              n.setAttribute('opacity', ci === idx ? '0.95' : '0.35');
+            }
+          });
+        } else {
+          const strip = document.getElementById('visTissueStrip');
+          const badge = document.getElementById('visAspirateBadge');
+          const zDot = document.getElementById('visZoneDot');
+          const zLbl = document.getElementById('visZoneLabel');
+          if (zDot) zDot.setAttribute('fill', it.color);
+          if (zLbl) zLbl.textContent = it.zone || '';
+          if (strip) {
+            strip.setAttribute('d', it.aspirated ? 'M 34 56 Q 12 85, 8 118' : 'M 34 56 Q 34 92, 34 128');
+            strip.setAttribute('stroke', it.aspirated ? '#e11d48' : '#38bdf8');
+          }
+          if (badge) {
+            badge.className = it.aspirated
+              ? 'text-xs font-semibold px-3 py-1 rounded-full bg-rose-100 text-rose-800'
+              : 'text-xs font-semibold px-3 py-1 rounded-full bg-sky-100 text-sky-800';
+            badge.textContent = it.aspirated ? '💨 強送氣：口前紙巾明顯吹起！' : '🫧 不送氣 / 擦音：紙巾平穩微動';
+          }
+        }
+
+        if (shouldPlay) {
+          playStandardAudio(it.audio || '', it.speak);
+        }
+      };
+
+      el.querySelectorAll('[data-vis-idx]').forEach(btn => {
+        btn.addEventListener('click', () => selectVisItem(Number(btn.dataset.visIdx), true));
+      });
+    }
+
+    function renderDeepDive(sections) {
+      const el = document.getElementById('deepDiveContainer');
+      if (!el) return;
+      el.innerHTML = sections.map((sec, sIdx) => `
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">${sec.title}</h3>
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-100">${sec.tag || '深度解析'}</span>
+          </div>
+          <div class="text-sm text-slate-700 leading-relaxed space-y-2">
+            ${(sec.paragraphs || []).map(p => `<p>${p.replace(/\n/g, '<br>')}</p>`).join('')}
+          </div>
+          ${sec.examples && sec.examples.length ? `
+            <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+              ${sec.examples.map((ex, eIdx) => `
+                <button type="button" data-dd-sec="${sIdx}" data-dd-ex="${eIdx}" class="dd-ex-btn flex items-center justify-between gap-2 p-3 rounded-xl border border-slate-200 bg-slate-50 hover:bg-indigo-50 hover:border-indigo-300 text-left transition">
+                  <div>
+                    <div class="text-sm font-bold text-slate-900">${ex.hanzi} <span class="text-xs font-semibold text-indigo-600 ml-1">${ex.pinyin}</span></div>
+                    <div class="text-[11px] text-slate-500 mt-0.5">${ex.note}</div>
+                  </div>
+                  <span class="shrink-0 w-8 h-8 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-indigo-600 shadow-sm">
+                    <i data-lucide="volume-2" class="w-4 h-4"></i>
+                  </span>
+                </button>
+              `).join('')}
+            </div>
+          ` : ''}
+        </div>
+      `).join('');
+
+      el.querySelectorAll('.dd-ex-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const ex = sections[Number(btn.dataset.ddSec)].examples[Number(btn.dataset.ddEx)];
+          playStandardAudio(ex.audio || '', ex.speak || ex.hanzi);
+        });
+      });
+    }
+
+    function renderContrastPairs(pairs) {
+      const el = document.getElementById('contrastPairsContainer');
+      if (!el) return;
+      if (!pairs || !pairs.length) {
+        el.classList.add('hidden');
+        return;
+      }
+      el.classList.remove('hidden');
+      el.innerHTML = `
+        <div class="mb-4">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900">實戰易混詞對比（點擊兩邊獨立試聽）</h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">每組兩個詞都有獨立發音按鈕，直接比較聲調、舌位與鼻音尾差異。</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          ${pairs.map((p, idx) => `
+            <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 space-y-2">
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" data-cp-idx="${idx}" data-cp-side="a" class="cp-btn flex items-center justify-between gap-1.5 p-2.5 rounded-lg bg-white border border-slate-200 hover:border-indigo-400 text-left transition">
+                  <div>
+                    <div class="text-xs font-bold text-indigo-600">${p.a.pinyin}</div>
+                    <div class="text-sm font-bold text-slate-900">${p.a.hanzi}</div>
+                    <div class="text-[10px] text-slate-400">${p.a.tag || ''}</div>
+                  </div>
+                  <i data-lucide="volume-2" class="w-4 h-4 text-indigo-600 shrink-0"></i>
+                </button>
+                <button type="button" data-cp-idx="${idx}" data-cp-side="b" class="cp-btn flex items-center justify-between gap-1.5 p-2.5 rounded-lg bg-white border border-slate-200 hover:border-rose-400 text-left transition">
+                  <div>
+                    <div class="text-xs font-bold text-rose-600">${p.b.pinyin}</div>
+                    <div class="text-sm font-bold text-slate-900">${p.b.hanzi}</div>
+                    <div class="text-[10px] text-slate-400">${p.b.tag || ''}</div>
+                  </div>
+                  <i data-lucide="volume-2" class="w-4 h-4 text-rose-600 shrink-0"></i>
+                </button>
+              </div>
+              <div class="text-[11px] text-slate-600 px-1">💡 ${p.note}</div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+
+      el.querySelectorAll('.cp-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = pairs[Number(btn.dataset.cpIdx)][btn.dataset.cpSide];
+          playStandardAudio(item.audio || '', item.speak || item.hanzi);
+        });
+      });
+    }
+
     // ==================== QUIZ (WORD-ONLY QUESTION, FULL-PHRASE ANSWER) ====================
     function renderQuizQuestion() {
       const questions = state.lesson.quizQuestions;
@@ -791,6 +1087,8 @@
       document.getElementById('quizCurrentNum').textContent = state.quizIndex + 1;
       document.getElementById('quizProgressText').textContent = `${state.quizIndex + 1} / ${questions.length}`;
       document.getElementById('quizScoreText').textContent = state.quizScore;
+      const bar = document.getElementById('quizProgressBar');
+      if (bar) bar.style.width = `${Math.round(((state.quizIndex + 1) / questions.length) * 100)}%`;
 
       document.getElementById('quizPinyinA').textContent = q.optA.pinyin;
       document.getElementById('quizCharA').textContent = q.optA.text;
