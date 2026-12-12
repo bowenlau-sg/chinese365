@@ -375,9 +375,17 @@
                 <div class="adv-hanzi-text text-base font-bold text-slate-900 mt-0.5 cursor-pointer select-none ${advState.blindMode ? 'blur-sm hover:blur-none bg-slate-200/60 rounded px-1 inline-block' : ''}" title="點擊或懸停顯示漢字">${ex.hanzi}</div>
                 <div class="text-[11px] text-slate-500 mt-0.5">${ex.cantoneseTip}</div>
               </div>
-              <button type="button" data-k="${kIdx}" data-e="${eIdx}" class="adv-ex-play shrink-0 w-9 h-9 rounded-xl bg-white border border-slate-300 hover:bg-indigo-50 text-indigo-600 flex items-center justify-center shadow-sm transition">
-                <i data-lucide="volume-2" class="w-4 h-4"></i>
-              </button>
+              <div class="flex flex-col sm:flex-row gap-1.5 shrink-0">
+                <button type="button" data-k="${kIdx}" data-e="${eIdx}" data-slot="1" class="adv-ex-play inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-white border border-slate-300 hover:bg-indigo-50 text-indigo-600 text-xs font-semibold shadow-sm transition">
+                  <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                  ${ex.audio2 ? `<span>${ex.label1 || ex.hanzi.split('/')[0].trim()}</span>` : ''}
+                </button>
+                ${ex.audio2 ? `
+                <button type="button" data-k="${kIdx}" data-e="${eIdx}" data-slot="2" class="adv-ex-play inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-white border border-slate-300 hover:bg-rose-50 text-rose-600 text-xs font-semibold shadow-sm transition">
+                  <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                  <span>${ex.label2 || ex.hanzi.split('/')[1]?.trim() || '對比音'}</span>
+                </button>` : ''}
+              </div>
             </div>
           `).join('')}
         </div>
@@ -387,7 +395,8 @@
     container.querySelectorAll('.adv-ex-play').forEach(btn => {
       btn.addEventListener('click', () => {
         const ex = data.keyPoints[Number(btn.dataset.k)].examples[Number(btn.dataset.e)];
-        playAdvAudio(ex.audio, ex.hanzi);
+        const isSecond = btn.dataset.slot === '2';
+        playAdvAudio(isSecond ? ex.audio2 : ex.audio, isSecond ? (ex.label2 || ex.hanzi) : (ex.label1 || ex.hanzi));
       });
     });
 
