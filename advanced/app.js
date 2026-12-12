@@ -366,7 +366,9 @@
           <h3 class="font-bold text-slate-900 text-base">${kp.title}</h3>
           <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">${kp.badge}</span>
         </div>
-        <p class="text-sm text-slate-600 leading-relaxed">${kp.body}</p>
+        <div class="text-sm text-slate-700 leading-relaxed space-y-2">
+          ${kp.body.split('\n').filter(Boolean).map(p => `<p>${p}</p>`).join('')}
+        </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
           ${kp.examples.map((ex, eIdx) => `
             <div class="p-3 rounded-xl border border-slate-200 bg-slate-50/70 flex items-center justify-between gap-2">
