@@ -49,6 +49,12 @@
   <!-- ==================== VIEW 1: 30-DAY DASHBOARD ==================== -->
   <div id="dashboard-view" class="max-w-5xl mx-auto px-3 sm:px-6 pt-4 sm:pt-6">
     <header class="bg-white rounded-2xl shadow-sm border border-indigo-100 p-4 sm:p-6 mb-5">
+      <div class="flex justify-end mb-2">
+        <button id="enterAdvBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white text-xs font-bold shadow-sm transition">
+          <span>✨ Advanced 進階版</span>
+          <span>→</span>
+        </button>
+      </div>
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div>
           <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 text-xs font-semibold mb-2">
@@ -1174,5 +1180,239 @@
       if (window.lucide) lucide.createIcons();
     });
   </script>
+
+  <!-- ==================== VIEW 3: CHINESE365 ADVANCED ==================== -->
+  <div id="advanced-view" class="hidden max-w-5xl mx-auto px-3 sm:px-6 pt-4 sm:pt-6">
+    <!-- Advanced Dashboard -->
+    <div id="adv-dash-wrap">
+      <header class="bg-white rounded-2xl shadow-sm border border-amber-200 p-4 sm:p-6 mb-5">
+        <div class="flex justify-between items-center gap-2 mb-3">
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-semibold">
+            <span>🔥</span>
+            <span>Chinese365 Advanced｜《雨晴悦讀》全系列重點精煉版（每集約 10 分鐘）</span>
+          </div>
+          <button id="exitAdvBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-indigo-600 text-white text-xs font-bold shadow-sm transition shrink-0">
+            <span>← 返回基礎 30 日 Dashboard</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <h1 class="text-xl sm:text-2xl font-bold text-slate-900">Chinese365 Advanced 進階實戰</h1>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1">按主題分集：遮字讀拼音、變調規則、輕聲兒化、粵普聲母轉換、倒裝詞量詞對譯，加上 YouTube 聽故事劇場。</p>
+          </div>
+          <div class="bg-amber-50/90 border border-amber-200 rounded-2xl p-3.5 sm:p-4 min-w-[240px]">
+            <div class="flex items-center justify-between text-xs font-semibold text-amber-900 mb-1.5">
+              <span>進階學習進度</span>
+              <span id="adv-progress-text" class="text-sm font-bold text-amber-700">0 / 12 集 (0%)</span>
+            </div>
+            <div class="w-full h-2.5 bg-amber-200/70 rounded-full overflow-hidden">
+              <div id="adv-progress-bar" class="h-full bg-amber-600 rounded-full transition-all duration-300" style="width: 0%"></div>
+            </div>
+            <div class="mt-2.5 flex items-center justify-between text-xs text-slate-600">
+              <span id="adv-fav-count">⭐ 已收藏：0 集</span>
+              <span class="text-emerald-700 font-semibold">✅ 12 集＋故事劇場就緒</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-5 pt-4 border-t border-slate-100">
+          <div class="flex flex-wrap gap-1.5" id="adv-theme-tabs"></div>
+        </div>
+
+        <div class="mt-3 flex justify-end">
+          <div class="relative w-full sm:w-72">
+            <input id="advSearchInput" type="text" placeholder="搜尋主題或關鍵字（如：變調、兒化、倒裝）..." class="w-full pl-8 pr-3 py-1.5 rounded-xl border border-slate-200 bg-white text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
+            <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2"></i>
+          </div>
+        </div>
+      </header>
+
+      <div id="adv-episodes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+
+      <!-- YouTube Story Theater -->
+      <div id="adv-stories-wrap" class="hidden space-y-5">
+        <div class="bg-white rounded-2xl border border-rose-200 shadow-sm p-5 sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div>
+              <h2 class="text-lg font-bold text-slate-900">🎧 聽故事學普通話（YouTube 嵌入式劇場）</h2>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">直接於本頁觀看「雨晴悦讀」有聲故事，訓練長篇沉浸聽力與自然語感。</p>
+            </div>
+            <a id="adv-story-ytlink" href="#" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold transition">
+              在 YouTube 開啟 ↗
+            </a>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+            <div class="lg:col-span-2 space-y-3">
+              <div class="aspect-video w-full rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 shadow-sm">
+                <iframe id="adv-story-iframe" class="w-full h-full" src="" title="聽故事學普通話" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              </div>
+              <div>
+                <h3 id="adv-story-title" class="font-bold text-base text-slate-900"></h3>
+                <p id="adv-story-desc" class="text-xs sm:text-sm text-slate-500 mt-0.5"></p>
+              </div>
+            </div>
+            <div id="adv-story-list" class="space-y-2.5 max-h-[420px] overflow-y-auto pr-1"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Advanced Episode Player -->
+    <div id="adv-player-wrap" class="hidden">
+      <header class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 mb-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+          <div class="flex items-center gap-2.5">
+            <button id="advBackToDashBtn" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">
+              <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+              <span>返回專題目錄</span>
+            </button>
+            <span id="advEpBadge" class="px-2.5 py-1 rounded-xl bg-amber-600 text-white font-bold text-xs">EP01</span>
+            <span id="advEpDuration" class="text-xs font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600"></span>
+          </div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button id="advEpCompleteBtn" type="button" class="px-3 py-1.5 rounded-lg border text-xs font-semibold transition">標記完成</button>
+            <div class="inline-flex rounded-lg bg-slate-100 p-0.5 border border-slate-200">
+              <button id="advSpeedSlowBtn" type="button" class="px-2.5 py-1 text-xs font-medium rounded-md text-slate-600">0.7x 慢速</button>
+              <button id="advSpeedNormBtn" type="button" class="px-2.5 py-1 text-xs font-medium rounded-md bg-white text-slate-900 shadow-sm">1.0x 正常</button>
+            </div>
+          </div>
+        </div>
+
+        <h2 id="advEpTitle" class="text-lg sm:text-xl font-bold text-slate-900"></h2>
+        <p id="advEpSummary" class="text-xs sm:text-sm text-slate-600 mt-1"></p>
+        <div class="mt-2">
+          <a id="advEpYtLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-rose-600 hover:text-rose-700 underline"></a>
+        </div>
+
+        <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-2 overflow-x-auto">
+          <button id="advTabNotes" type="button" class="tab-btn-active flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition">1. 重點精講與遮字盲讀</button>
+          <button id="advTabQuiz" type="button" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-slate-600 bg-slate-100 hover:bg-slate-200 whitespace-nowrap transition">2. 聽辨與轉換測驗</button>
+          <button id="advTabMouth" type="button" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-slate-600 bg-slate-100 hover:bg-slate-200 whitespace-nowrap transition">3. 口型與舌位動畫</button>
+          <button id="advTabRecord" type="button" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-slate-600 bg-slate-100 hover:bg-slate-200 whitespace-nowrap transition">4. 跟讀錄音 A/B 對比</button>
+        </div>
+      </header>
+
+      <!-- Tab 1: Key Points + Blind Pinyin -->
+      <section id="advPanelNotes" class="space-y-4">
+        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+          <div class="text-xs sm:text-sm text-amber-900">
+            <strong>💡 頻道核心訓練法：</strong>開啟「遮住漢字」後只看純拼音朗讀，打破「廣東話＝中文」條件反射！點擊模糊漢字可隨時揭曉。
+          </div>
+          <button id="advBlindToggleBtn" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold shadow-sm transition">🙈 遮住漢字・只讀拼音</button>
+        </div>
+        <div id="advNotesList" class="space-y-4"></div>
+      </section>
+
+      <!-- Tab 2: Quiz -->
+      <section id="advPanelQuiz" class="hidden">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-slate-900 text-base sm:text-lg">實戰聽辨與粵普轉換測驗</h3>
+            <div class="text-xs font-semibold bg-slate-100 px-3 py-1.5 rounded-xl">
+              進度 <span id="advQuizProgress" class="text-amber-700">1 / 3</span> ｜ 答對 <span id="advQuizScore" class="text-emerald-600">0</span>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+            <p id="advQuizPrompt" class="font-bold text-slate-900 text-sm sm:text-base"></p>
+            <button id="advQuizPlayBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-semibold shadow-sm transition">
+              <i data-lucide="volume-2" class="w-4 h-4"></i>
+              <span>播放題目音訊</span>
+            </button>
+          </div>
+          <div id="advQuizOptions" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+          <div id="advQuizFeedback" class="hidden">
+            <div id="advQuizFbTitle" class="font-bold text-sm"></div>
+            <p id="advQuizFbExplain" class="text-sm mt-1"></p>
+            <button id="advQuizNextBtn" type="button" class="mt-3 px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold">下一題 →</button>
+          </div>
+          <div id="advQuizSummary" class="hidden rounded-2xl bg-emerald-50 border border-emerald-200 p-5 text-center space-y-3">
+            <div class="font-bold text-emerald-900 text-base">本集測驗完成！</div>
+            <p id="advQuizSummaryText" class="text-sm text-emerald-800"></p>
+            <button id="advQuizRestartBtn" type="button" class="px-4 py-2 rounded-xl bg-white border border-emerald-300 text-emerald-800 text-xs font-semibold">重新測驗</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 3: Mouth & Tongue SVG -->
+      <section id="advPanelMouth" class="hidden">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <h3 class="font-bold text-slate-900 text-base sm:text-lg">動態口腔舌位與口型示範</h3>
+            <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200">
+              <button id="advMouthLeftBtn" type="button"></button>
+              <button id="advMouthRightBtn" type="button"></button>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-6 bg-slate-50 border border-slate-200 rounded-2xl p-4">
+              <svg viewBox="0 0 360 270" class="w-full max-w-[360px] mx-auto select-none">
+                <path d="M 75 85 C 125 48, 225 48, 285 110 L 285 235 L 75 235 Z" fill="#fff1f2" stroke="#fda4af" stroke-width="2" />
+                <path d="M 92 108 Q 145 78 210 92 Q 250 102 270 140" fill="none" stroke="#9f1239" stroke-width="5" stroke-linecap="round" />
+                <path id="advPalateHighlight" d="M 135 88 Q 165 82 195 88" fill="none" stroke="#e11d48" stroke-width="8" stroke-linecap="round" opacity="0.2" />
+                <rect x="82" y="108" width="11" height="22" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+                <rect x="82" y="178" width="11" height="20" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+                <ellipse id="advUpperLip" cx="72" cy="122" rx="6" ry="12" fill="#fb7185" />
+                <ellipse id="advLowerLip" cx="72" cy="186" rx="6" ry="12" fill="#fb7185" />
+                <path id="advTonguePath" class="tongue-transition" d="M 88 228 Q 120 194 172 192 Q 214 190 242 204 L 242 232 Z" fill="#f43f5e" opacity="0.88" />
+                <circle id="advContactDot" class="dot-transition" cx="148" cy="122" r="7" fill="#0284c7" />
+                <text id="advContactLabel" x="148" y="106" font-size="11" font-weight="700" fill="#0369a1"></text>
+              </svg>
+            </div>
+            <div class="lg:col-span-6 space-y-4">
+              <div class="rounded-2xl p-4 border border-slate-200 bg-slate-50 space-y-2">
+                <div class="flex items-center justify-between gap-2">
+                  <h4 id="advMouthTitle" class="font-bold text-slate-900 text-sm sm:text-base"></h4>
+                  <span id="advMouthBadge" class="text-xs font-semibold px-2 py-0.5 rounded bg-amber-100 text-amber-800"></span>
+                </div>
+                <ul id="advMouthList" class="text-xs sm:text-sm text-slate-700 space-y-1.5 list-disc pl-5"></ul>
+              </div>
+              <div class="rounded-xl bg-amber-50 border border-amber-200 p-3 text-xs sm:text-sm text-amber-900">
+                <strong>💡 發音要訣：</strong><span id="advMouthTip"></span>
+              </div>
+              <div id="advMouthSyllables" class="grid grid-cols-2 gap-2.5"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 4: Recording & A/B Comparison -->
+      <section id="advPanelRecord" class="hidden">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-5">
+          <div id="advPhraseSelector" class="grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <div id="advActivePinyin" class="text-xs sm:text-sm font-semibold text-amber-700"></div>
+              <div id="advActiveHanzi" class="text-xl sm:text-2xl font-bold text-slate-900 mt-1"></div>
+              <div id="advActiveNote" class="text-xs text-slate-500 mt-1"></div>
+            </div>
+            <button id="advRecPlayStdBtn" type="button" class="shrink-0 inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-medium px-4 py-2.5 rounded-xl transition">
+              <i data-lucide="volume-2" class="w-4 h-4"></i>
+              <span>聽 AI 標準示範</span>
+            </button>
+          </div>
+          <div class="border border-slate-200 rounded-2xl p-5 text-center space-y-3">
+            <div class="flex items-center justify-center gap-3">
+              <button id="advRecToggleBtn" type="button" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-rose-600 hover:bg-rose-700 text-white font-semibold shadow-md transition">
+                <i data-lucide="mic" class="w-4 h-4"></i>
+                <span id="advRecBtnLabel">開始錄音</span>
+              </button>
+              <span id="advRecTimer" class="font-mono text-sm font-semibold text-slate-600">00:00</span>
+            </div>
+            <p id="advRecStatus" class="text-xs text-slate-500">點擊「開始錄音」，對照 AI 發音朗讀一次（最長 15 秒）。</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <button id="advAbPlayStdBtn" type="button" class="px-4 py-3 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs sm:text-sm font-semibold transition">A：播標準 AI 發音</button>
+            <button id="advAbPlayUserBtn" type="button" disabled class="px-4 py-3 rounded-xl bg-slate-100 text-slate-700 text-xs sm:text-sm font-semibold disabled:opacity-40 transition">B：播自己錄音</button>
+            <button id="advAbAutoBtn" type="button" disabled class="px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold disabled:opacity-40 transition">自動 A → B 連播</button>
+          </div>
+          <audio id="advUserAudioEl" class="hidden"></audio>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="advanced/manifest.js"></script>
+  <script src="advanced/app.js"></script>
 </body>
 </html>
