@@ -2,7 +2,7 @@
 window.CHINESE365_ADV_THEMES = [
   {
     "id": "all",
-    "label": "全部專題 (12 集)"
+    "label": "全部專題 (13 集)"
   },
   {
     "id": "t1",
@@ -146,6 +146,16 @@ window.CHINESE365_ADV_MANIFEST = [
     "focus": "9 個拆開反選詞、12 組倒裝詞（含飯盒 vs 盒飯）、語序（你食先）、量詞（條 vs 根）",
     "ytUrl": "https://www.youtube.com/watch?v=TiiNPvD87a4",
     "file": "advanced/ep12.js"
+  },
+  {
+    "id": "ep13",
+    "ep": "EP13",
+    "theme": "t5",
+    "duration": "約 10 分鐘",
+    "title": "社交用語、話/講/傾、幾 vs 多少、茶樓點心與咖啡對譯",
+    "focus": "「話」字 6 義轉換、幾 vs 多少、打招呼禮儀、茶樓點心與咖啡、斜槓族與俗語",
+    "ytUrl": "https://www.youtube.com/watch?v=zN21fRgYQk4",
+    "file": "advanced/ep13.js"
   }
 ];
 
