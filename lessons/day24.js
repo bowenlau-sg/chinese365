@@ -92,6 +92,358 @@ window.CHINESE365_LESSONS['day24'] = {
         "audioPhrase": "data:audio/mpeg;base64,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"
       },
       "explain": "「來 lái」以 i 收尾，連讀成 lái ya；「辦 bàn」以 -n 收尾，連讀成 bàn na。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "duì ya",
+        "text": "對呀（duì ya）",
+        "type": "i尾變 ya",
+        "speakWord": "對呀",
+        "speakPhrase": "對呀就是",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "duì wa",
+        "text": "對哇（不自然）",
+        "type": "錯配",
+        "speakWord": "多哇",
+        "speakPhrase": "好多哇",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「對 duì」以 i 收尾，後面「啊」自然音變成 ya。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "hǎo ya",
+        "text": "好呀（不常用音變）",
+        "type": "錯配",
+        "speakWord": "寫呀",
+        "speakPhrase": "快寫呀",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "hǎo wa",
+        "text": "好哇（hǎo wa）",
+        "type": "ao尾變 wa",
+        "speakWord": "好哇",
+        "speakPhrase": "真好哇",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「好 hǎo」收圓唇 o/u，後面「啊」自然音變成 wa。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "lái ya",
+        "text": "來呀（kuài lái ya）",
+        "type": "ai尾變 ya",
+        "speakWord": "快來呀",
+        "speakPhrase": "快來呀",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "lái na",
+        "text": "來哪（錯配）",
+        "type": "錯配",
+        "speakWord": "難哪",
+        "speakPhrase": "真難哪",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「來 lái」以 i 尾收音，後面「啊」變 ya。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "zǒu ya",
+        "text": "走呀（錯配）",
+        "type": "錯配",
+        "speakWord": "去呀",
+        "speakPhrase": "快去呀",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "zǒu wa",
+        "text": "走哇（zǒu wa）",
+        "type": "ou尾變 wa",
+        "speakWord": "走哇",
+        "speakPhrase": "快走哇",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「走 zǒu」以 u 收尾，連讀「啊」自然變成 wa。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "nán na",
+        "text": "難哪（zhēn nán na）",
+        "type": "-n尾變 na",
+        "speakWord": "難哪",
+        "speakPhrase": "真難哪",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "nán wa",
+        "text": "難哇（錯配）",
+        "type": "錯配",
+        "speakWord": "苦哇",
+        "speakPhrase": "真苦哇",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「難 nán」收前鼻 -n，連讀「啊」變 na。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "xíng na",
+        "text": "行哪（錯配）",
+        "type": "錯配",
+        "speakWord": "真哪",
+        "speakPhrase": "真哪",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "xíng nga",
+        "text": "行啊（xíng nga）",
+        "type": "-ng尾變 nga",
+        "speakWord": "行啊",
+        "speakPhrase": "真行啊",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「行 xíng」收後鼻 -ng，連讀「啊」帶出 nga。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "qù ya",
+        "text": "去呀（qù ya）",
+        "type": "ü尾變 ya",
+        "speakWord": "去呀",
+        "speakPhrase": "快去呀",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "qù wa",
+        "text": "去哇（錯配）",
+        "type": "錯配",
+        "speakWord": "住哇",
+        "speakPhrase": "去住哇",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「去 qù」實際讀 qǜ（ü 尾），後面「啊」變 ya。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "kū ya",
+        "text": "哭呀（錯配）",
+        "type": "錯配",
+        "speakWord": "飛呀",
+        "speakPhrase": "快飛呀",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "kū wa",
+        "text": "哭哇（kū wa）",
+        "type": "u尾變 wa",
+        "speakWord": "哭哇",
+        "speakPhrase": "別哭哇",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「哭 kū」以 u 收尾，後面「啊」變 wa。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "xiǎo xīn na",
+        "text": "小心哪（-n → na）",
+        "type": "-n尾變 na",
+        "speakWord": "小心哪",
+        "speakPhrase": "要小心哪",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "xiǎo xīn wa",
+        "text": "小心哇（錯配）",
+        "type": "錯配",
+        "speakWord": "加油哇",
+        "speakPhrase": "加油哇",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「心 xīn」係前鼻 -n 尾，連讀變 na。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "chàng na",
+        "text": "唱哪（錯配）",
+        "type": "錯配",
+        "speakWord": "看哪",
+        "speakPhrase": "快看哪",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "chàng nga",
+        "text": "唱啊（-ng → nga）",
+        "type": "-ng尾變 nga",
+        "speakWord": "唱啊",
+        "speakPhrase": "大聲唱啊",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「唱 chàng」係後鼻 -ng 尾，連讀變 nga。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "shì a",
+        "text": "是啊（shì ra/a）",
+        "type": "翹舌連讀",
+        "speakWord": "是啊",
+        "speakPhrase": "就是啊",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "shì wa",
+        "text": "是哇（錯配）",
+        "type": "錯配",
+        "speakWord": "多哇",
+        "speakPhrase": "真多哇",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「是 shì」為翹舌元音，唔會變成 wa。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "tiān ya",
+        "text": "天呀（錯配）",
+        "type": "錯配",
+        "speakWord": "飛呀",
+        "speakPhrase": "飛呀",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "tiān na",
+        "text": "天哪（tiān na）",
+        "type": "-n尾變 na",
+        "speakWord": "天哪",
+        "speakPhrase": "我的天哪",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「天 tiān」以 -n 收尾，所以「天啊」變讀「天哪 na」。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "duō wa",
+        "text": "多哇（hěn duō wa）",
+        "type": "uo/o尾變 wa",
+        "speakWord": "多哇",
+        "speakPhrase": "真多哇",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "duō na",
+        "text": "多哪（錯配）",
+        "type": "錯配",
+        "speakWord": "近哪",
+        "speakPhrase": "真近哪",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「多 duō」圓唇 o 尾，連讀帶出 wa。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "kàn wa",
+        "text": "看哇（錯配）",
+        "type": "錯配",
+        "speakWord": "走哇",
+        "speakPhrase": "走哇",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "kàn na",
+        "text": "看哪（kàn na）",
+        "type": "-n尾變 na",
+        "speakWord": "看哪",
+        "speakPhrase": "快看哪",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「看 kàn」係 -n 尾，所以「看啊」變 na。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "fēi ya",
+        "text": "飛呀（fēi ya）",
+        "type": "ei尾變 ya",
+        "speakWord": "飛呀",
+        "speakPhrase": "飛呀飛",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "fēi wa",
+        "text": "飛哇（錯配）",
+        "type": "錯配",
+        "speakWord": "追哇",
+        "speakPhrase": "別追哇",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「飛 fēi」以 i 收尾，連讀變 ya。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "máng na",
+        "text": "忙哪（錯配）",
+        "type": "錯配",
+        "speakWord": "甜哪",
+        "speakPhrase": "真甜哪",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "máng nga",
+        "text": "忙啊（máng nga）",
+        "type": "-ng尾變 nga",
+        "speakWord": "忙啊",
+        "speakPhrase": "好忙啊",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「忙 máng」係 -ng 尾，連讀變 nga。"
     }
   ],
   "mouthGuide": {
@@ -212,6 +564,221 @@ window.CHINESE365_LESSONS['day24'] = {
       "hanzi": "是呀，沒錯哇！",
       "note": "重點：注意句末輕聲語氣助詞的連貫性。",
       "audio": "data:audio/mpeg;base64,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u1Ob1XWySLQo05LZqyEBCQR1wADBnc7kbyYFzZYa3NZvxnEkEAfRoQqYVjBhBRiPmaMbotY9GlUl//NkxDQcyx7yPnjE3tb1T2DEBBkY2qTJ+dj1RRTf//RN3mRwtHEIKCFKQSVxKohs3/9NnWjVTI+f3I7oVlDsMomJpxFk8VMNT9tgxCqqAEEKuN6vGABxqWQStdQzFyRCR6MX8LkfQrea6zY+oi8h/ojElUVyZCPlW9tvSyO63W1dFYZMrFTQpQUPqIiKqiIz//NkxEMcMj69/nsKXMpkMUooNKJKo31brf/laxdJt2OYwkqUavsRxWzpvXKuDUBlnGmm1uEX1IOJv65iWAACrLJ5kNAfXFY+vU69bDU+csfRRRu16umRyRSimNlqVKYOvZpmVF919++LMzLRsn3UrGKr6oYEdA4IHCFkpoaDrxEOUExO3dk/366VWkzXEmLo//NkxFUckja1nmDFTBVYZv9l/Z3nVGbSIBvPAEsoYRALBU74sKHjbnPmKhEJl2aAWANLB9FRjYelDXHRdV3ddgfdpVG4tbEwdg7A6qSohyJZVIoTIMmUF9qzZxtumzcKVW+/HpiKmIwyxABjLOuYat7P0ioUrV7f//RvNMZS2dDATl00tw7WW//kaqWhIOHw//NkxGUcEkKUrmGFTJhoYMmFBzuOoF+GqgcIDdlEJB4SmUSaHUZCQoUniMESVON+EpWr0WrAkLiAATUpDwyOl4SfcJGsrlhtdszY/q7H6kwICFEYnI/Y9j+iVd+VUNSjMfPzGf6S25qlgShNYKr6Tr2WatLol8KWDBKEhERBY1ytLBFVZSvgyuOKi/TtJfK6//NkxHcaijZ9VkjFUI++JJ7g5AeOwag1MnzE9TE4+e3VsskkSYmnh6AkbiCsfPTIuqjo+nhpN1KFnoo4l1X2b4ZpNKOgBIFpANgbD4FjnDoRiRVVi1kla7U1R6Hf9Q+s68Jnaj2R/+r6l/lXLTK4LPHFA0KABNdejjvo+EFwwPiUVEJw6dSXUbc1GvyZQwNC//NkxI8a8a5AAMMQXDL///5Zb+rWPf/7GsssBggQNHI//yNQwMFLLFBAwlNqaaKr///lVXT9NN/5VXb//////+VU0/2iqqqqmmmmiqqqqmmmmipMQU1FMy4xMDBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NkxKYaQbF4AMJGbVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV"
+    }
+  ],
+  "visualLab": {
+    "type": "tone_chart",
+    "title": "語氣助詞「啊 (a)」連讀變音四大路線圖",
+    "subtitle": "句尾「啊」唔係死板板讀 a！佢會自動「黐住」前面隻字嘅收尾音，變成 ya / wa / na / nga，講嘢即刻順滑一倍！",
+    "items": [
+      {
+        "id": "d24_1",
+        "label": "前字收 a/o/e/i/ü → 變「呀 ya」",
+        "pinyin": "是啊 shì ya / 快來啊 kuài lái ya",
+        "speak": "快來呀",
+        "curve": "M 40 70 Q 150 70, 260 110",
+        "color": "#0284c7",
+        "level": "a → ya",
+        "cantoneseContrast": "例如「真好聽，來啊 → lái ya」、「是你啊 → shì ya」，連讀時自然帶出 y 滑音。",
+        "desc": "前面元音為 a, o, e, i, ü 或 ê 時，「啊」連讀變為 ya（呀）。"
+      },
+      {
+        "id": "d24_2",
+        "label": "前字收 u/ao/ou → 變「哇 wa」",
+        "pinyin": "好啊 hǎo wa / 走啊 zǒu wa",
+        "speak": "真好哇",
+        "curve": "M 40 135 Q 150 115, 260 80",
+        "color": "#10b981",
+        "level": "a → wa",
+        "cantoneseContrast": "「好啊、走啊、多苦啊」因為收圓唇 u/o，順勢張開口就變成「哇 wa」！",
+        "desc": "前面收 u, ao, ou 時，圓唇順勢打開變成 wa（哇）。"
+      },
+      {
+        "id": "d24_3",
+        "label": "前字收 -n → 變「哪 na」",
+        "pinyin": "真難啊 zhēn nán na / 看啊 kàn na",
+        "speak": "真難哪",
+        "curve": "M 40 100 Q 150 100, 260 120",
+        "color": "#e11d48",
+        "level": "a → na",
+        "cantoneseContrast": "「小心啊 xīn na」、「真難啊 nán na」，舌尖頂住齒齦放開就自動變 na！",
+        "desc": "前面收前鼻音 -n 時，鼻音舌尖放開連讀成 na（哪）。"
+      },
+      {
+        "id": "d24_4",
+        "label": "前字收 -ng → 變「nga」",
+        "pinyin": "行啊 xíng nga / 唱啊 chàng nga",
+        "speak": "行啊",
+        "curve": "M 40 100 Q 150 90, 260 115",
+        "color": "#f59e0b",
+        "level": "a → nga",
+        "cantoneseContrast": "「行啊、太棒啊」舌根抵軟顎後放開，變成帶後鼻音嘅 nga（漢字依然寫「啊」）。",
+        "desc": "前面收後鼻音 -ng 時，自然連讀成 nga。"
+      }
+    ]
+  },
+  "deepDive": [
+    {
+      "title": "一、點解要學「啊」的音變？",
+      "tag": "核心原理",
+      "paragraphs": [
+        "好多香港人講「太好啊！」「是啊！」「行啊！」時，會喺「好」同「啊」中間刻意停一停再重新開口讀個「啊 (ā)」，聽落極度生硬兼有「斷裂感」。",
+        "其實喺語音流入面，唔使刻意背公式，只要你**唔停頓、直接將前面隻字尾音連住「啊」張開口**，嘴型同舌位就會物理上自動變出 ya / wa / na / nga！"
+      ],
+      "examples": [
+        {
+          "hanzi": "太好了啊",
+          "pinyin": "tài hǎo le a → ya/la",
+          "note": "自然連氣唔斷開",
+          "speak": "太好哇"
+        },
+        {
+          "hanzi": "行啊",
+          "pinyin": "xíng nga",
+          "note": "-ng 尾順勢連出 nga",
+          "speak": "行啊"
+        },
+        {
+          "hanzi": "小心啊",
+          "pinyin": "xiǎo xīn na",
+          "note": "-n 尾順勢連出 na",
+          "speak": "小心哪"
+        }
+      ]
+    },
+    {
+      "title": "二、五大音變規則速查（加埋 z/c/s 與 zh/ch/sh 特例）",
+      "tag": "規則整理",
+      "paragraphs": [
+        "除咗 ya、wa、na、nga 四大類，仲有第五類：前面係平舌 zi/ci/si 或翹舌 zhi/chi/shi/ri 時，連讀「啊」會變成柔和嘅 za 或 ra（例如「好多次啊 cì za」、「是啊 shì ra」——書寫照舊寫「啊」，口語自然帶過即可）。"
+      ],
+      "examples": [
+        {
+          "hanzi": "對啊",
+          "pinyin": "duì ya",
+          "note": "ui 尾收 i → 變 ya",
+          "speak": "對呀"
+        },
+        {
+          "hanzi": "加油啊",
+          "pinyin": "jiā yóu wa",
+          "note": "ou 尾收 u → 變 wa",
+          "speak": "加油哇"
+        }
+      ]
+    },
+    {
+      "title": "三、點樣講得自然親切，唔好似背書？",
+      "tag": "語氣訓練",
+      "paragraphs": [
+        "「啊」讀輕聲時，語氣上揚代表疑問或驚訝（真的呀？）；語氣輕微下降代表贊同或感歎（真好哇！）。將語氣詞讀柔和，即刻令你嘅普通話充滿人情味。"
+      ],
+      "examples": [
+        {
+          "hanzi": "真的嗎？",
+          "pinyin": "zhēn de ma",
+          "note": "疑問語氣微揚",
+          "speak": "真的嗎"
+        },
+        {
+          "hanzi": "快走吧！",
+          "pinyin": "kuài zǒu ba",
+          "note": "催促建議輕短",
+          "speak": "快走吧"
+        }
+      ]
+    }
+  ],
+  "contrastPairs": [
+    {
+      "a": {
+        "hanzi": "對呀",
+        "pinyin": "duì ya",
+        "speak": "對呀",
+        "tag": "i尾 → ya"
+      },
+      "b": {
+        "hanzi": "好哇",
+        "pinyin": "hǎo wa",
+        "speak": "好哇",
+        "tag": "ao尾 → wa"
+      },
+      "note": "i 尾連 ya vs ao/u 尾連 wa"
+    },
+    {
+      "a": {
+        "hanzi": "快來呀",
+        "pinyin": "kuài lái ya",
+        "speak": "快來呀",
+        "tag": "ai → ya"
+      },
+      "b": {
+        "hanzi": "快走哇",
+        "pinyin": "kuài zǒu wa",
+        "speak": "快走哇",
+        "tag": "ou → wa"
+      },
+      "note": "ai 連 ya vs ou 連 wa"
+    },
+    {
+      "a": {
+        "hanzi": "真難哪",
+        "pinyin": "zhēn nán na",
+        "speak": "真難哪",
+        "tag": "-n → na"
+      },
+      "b": {
+        "hanzi": "真棒啊",
+        "pinyin": "zhēn bàng nga",
+        "speak": "真棒啊",
+        "tag": "-ng → nga"
+      },
+      "note": "-n 連 na vs -ng 連 nga"
+    },
+    {
+      "a": {
+        "hanzi": "小心哪",
+        "pinyin": "xiǎo xīn na",
+        "speak": "小心哪",
+        "tag": "-n → na"
+      },
+      "b": {
+        "hanzi": "行啊",
+        "pinyin": "xíng nga",
+        "speak": "行啊",
+        "tag": "-ng → nga"
+      },
+      "note": "xīn na vs xíng nga"
+    },
+    {
+      "a": {
+        "hanzi": "看哪",
+        "pinyin": "kàn na",
+        "speak": "看哪",
+        "tag": "-n → na"
+      },
+      "b": {
+        "hanzi": "唱啊",
+        "pinyin": "chàng nga",
+        "speak": "唱啊",
+        "tag": "-ng → nga"
+      },
+      "note": "kàn na vs chàng nga"
+    },
+    {
+      "a": {
+        "hanzi": "去呀",
+        "pinyin": "qù ya",
+        "speak": "去呀",
+        "tag": "ü → ya"
+      },
+      "b": {
+        "hanzi": "哭哇",
+        "pinyin": "kū wa",
+        "speak": "哭哇",
+        "tag": "u → wa"
+      },
+      "note": "qù(ü) 連 ya vs kū(u) 連 wa"
     }
   ]
 };

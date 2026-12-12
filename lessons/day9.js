@@ -92,6 +92,358 @@ window.CHINESE365_LESSONS['day9'] = {
         "audioPhrase": "data:audio/mpeg;base64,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"
       },
       "explain": "「三 sān」持續平穩送氣，後面緊接前鼻音 -n。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "zǎo",
+        "text": "早（早上）",
+        "type": "z 不送氣",
+        "speakWord": "早",
+        "speakPhrase": "早上",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "cǎo",
+        "text": "草（青草）",
+        "type": "c 送氣",
+        "speakWord": "草",
+        "speakPhrase": "青草",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「早 zǎo」不送氣；「草 cǎo」平舌強送氣。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "sān",
+        "text": "三（星期三）",
+        "type": "s 平舌擦音",
+        "speakWord": "三",
+        "speakPhrase": "星期三",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "cān",
+        "text": "餐（餐廳）",
+        "type": "c 平舌送氣",
+        "speakWord": "餐",
+        "speakPhrase": "餐廳",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「三 sān」無爆破；「餐 cān」先堵住再噴氣。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "zài",
+        "text": "在（現在）",
+        "type": "z 不送氣",
+        "speakWord": "在",
+        "speakPhrase": "現在",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "cài",
+        "text": "菜（炒菜）",
+        "type": "c 送氣",
+        "speakWord": "菜",
+        "speakPhrase": "炒菜",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「在 zài」不送氣；「菜 cài」送氣。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "sì",
+        "text": "四（四點）",
+        "type": "s 平舌擦音",
+        "speakWord": "四",
+        "speakPhrase": "四點",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "cì",
+        "text": "次（一次）",
+        "type": "c 平舌送氣",
+        "speakWord": "次",
+        "speakPhrase": "一次",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「四 sì」直接擦音；「次 cì」有噴氣爆破。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "zuò",
+        "text": "做（做事）",
+        "type": "z 不送氣",
+        "speakWord": "做",
+        "speakPhrase": "做事",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "cuò",
+        "text": "錯（對錯）",
+        "type": "c 送氣",
+        "speakWord": "錯",
+        "speakPhrase": "對錯",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「做 zuò」不送氣；「錯 cuò」平舌送氣。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "zì",
+        "text": "字（寫字）",
+        "type": "z 不送氣",
+        "speakWord": "字",
+        "speakPhrase": "寫字",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "sì",
+        "text": "寺（寺廟）",
+        "type": "s 平舌擦音",
+        "speakWord": "寺",
+        "speakPhrase": "寺廟",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「字 zì」先阻再放；「寺 sì」純摩擦音。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "cóng",
+        "text": "從（從前）",
+        "type": "c 送氣",
+        "speakWord": "從",
+        "speakPhrase": "從前",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "sóng",
+        "text": "送（sòng 對比：從/送）",
+        "type": "s 擦音",
+        "speakWord": "送",
+        "speakPhrase": "送禮",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「從 cóng」送氣陽平；「送 sòng」擦音去聲。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "zǒng",
+        "text": "總（總是）",
+        "type": "z 不送氣",
+        "speakWord": "總",
+        "speakPhrase": "總是",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "cǒng",
+        "text": "聰（cōng 對比：總/聰）",
+        "type": "c 送氣",
+        "speakWord": "聰",
+        "speakPhrase": "聰明",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「總 zǒng」不送氣；「聰 cōng」平舌送氣。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "sǎo",
+        "text": "掃（打掃）",
+        "type": "s 擦音",
+        "speakWord": "掃",
+        "speakPhrase": "打掃",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "zǎo",
+        "text": "棗（紅棗）",
+        "type": "z 不送氣",
+        "speakWord": "棗",
+        "speakPhrase": "紅棗",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「掃 sǎo」平舌擦音；「棗 zǎo」平舌塞擦音。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "zēng",
+        "text": "增（增加）",
+        "type": "z 不送氣",
+        "speakWord": "增",
+        "speakPhrase": "增加",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "céng",
+        "text": "曾（曾經）",
+        "type": "c 送氣",
+        "speakWord": "曾",
+        "speakPhrase": "曾經",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「增 zēng」不送氣；「曾 céng」強送氣。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "sī",
+        "text": "思（意思）",
+        "type": "s 擦音",
+        "speakWord": "思",
+        "speakPhrase": "意思",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "cí",
+        "text": "詞（詞語）",
+        "type": "c 送氣",
+        "speakWord": "詞",
+        "speakPhrase": "詞語",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「思 sī」持續擦音；「詞 cí」平舌送氣。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "zuǐ",
+        "text": "嘴（嘴巴）",
+        "type": "z 不送氣",
+        "speakWord": "嘴",
+        "speakPhrase": "嘴巴",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "suǐ",
+        "text": "隨（suí 對比：嘴/隨）",
+        "type": "s 擦音",
+        "speakWord": "隨",
+        "speakPhrase": "隨便",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「嘴 zuǐ」不送氣塞擦；「隨 suí」摩擦音。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "cái",
+        "text": "才（剛才）",
+        "type": "c 送氣",
+        "speakWord": "才",
+        "speakPhrase": "剛才",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "zái",
+        "text": "在（zài 對比：才/在）",
+        "type": "z 不送氣",
+        "speakWord": "在",
+        "speakPhrase": "在家",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「才 cái」平舌送氣；「在 zài」不送氣。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "sòng",
+        "text": "送（贈送）",
+        "type": "s 擦音",
+        "speakWord": "送",
+        "speakPhrase": "贈送",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "zòng",
+        "text": "重（複，註：chóng，對比：總 zǒng）",
+        "type": "z 不送氣",
+        "speakWord": "總",
+        "speakPhrase": "總結",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「送 sòng」平舌擦音；「總 zǒng」平舌塞擦。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "cū",
+        "text": "粗（粗心）",
+        "type": "c 送氣",
+        "speakWord": "粗",
+        "speakPhrase": "粗心",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "sū",
+        "text": "蘇（復甦）",
+        "type": "s 擦音",
+        "speakWord": "蘇",
+        "speakPhrase": "復甦",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「粗 cū」強噴氣；「蘇 sū」純擦音。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "zú",
+        "text": "足（足球）",
+        "type": "z 不送氣",
+        "speakWord": "足",
+        "speakPhrase": "足球",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "cù",
+        "text": "醋（吃醋）",
+        "type": "c 送氣",
+        "speakWord": "醋",
+        "speakPhrase": "吃醋",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「足 zú」不送氣陽平；「醋 cù」送氣去聲。"
     }
   ],
   "mouthGuide": {
@@ -212,6 +564,221 @@ window.CHINESE365_LESSONS['day9'] = {
       "hanzi": "自私的人。",
       "note": "重點：「自 zì」不送氣，「私 sī」平穩擦音。",
       "audio": "data:audio/mpeg;base64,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J7U5cXIa8krEMxIgEi+CxQbPf+Z+sz0zk1m0/lkwlCUOyURYB5Uyld37Pda9rWybW2bfEywvRLVqzBFRVf+wqpIwUcFWB4JKAMsXcbERUyBkGrk4uKpiuDGwjdwzybjUSjnnjNNzKjnvRWfd/b8Z2ACt8mkuZw9mjUVTWuqhtxsE//NkxMonqjZwBuYYRClZ3AVkJu1pSvcmxrUqh9YPhJZjr7xU1yn1xtSFQcrWatcjb9eVjVpurg/tSYgeKW3dqaYJKLGGSaCyhXBwikuJgOWHxZvKplruK+/R9CYeH4d0EPzirjNuhAWNOAbu02aoZ0hmoTM01pWZ1iukDRiqRTrZgujFc+9Kvx99hqw4UlQK//NkxK4eclZQAtDQnCToFaHNyGFi4HVRDhtawW2Npoc/VJk6GV1L6XG1TTEX4B2Ob9XJagyDDj7EsE1AAxRMeEv9RzmW7siIDuthO1REe32InCIdDdEPlTjmlkznZT5BQOCeBsaNDI4s16TwnMrAgoTEDywiFAwcadH599RYc1xq7C2UrMFZ8xcncIoGakNk//NkxLcWwVJMKNBGcEg0MvYgwYuLAUV8TUEyXTVgYTC5iRk4B1mOMLo0AM4lGck32eblGl2OSFEZMyZA6RRFDUCu0BBQbYQxTGVD5OCMSFpCRQgAqIBHhyqdOkgIa08YmzVDGZa1QGp6cqINKkMsjgMpUtcgq7rKXS5yUoRrmbzJS0jb//xYRG8hIXcll770//NkxN8a2VJIMNBGdLEmvOPWbVX1Tts2+7IP7//1zIFO6ooUma0+MQFiEiAspHaRfrQfcavuUkUfO9mcU1ypQ26FDarKwEGrBUYwxx1jkxpOqJZm1NaszBJSh6y8qlROzCag6ghS9wqLqda0mPgnBpqg4otdFMlOxsb6sJF/qyLftgUuDTdtz5fNxp6hKX5+//NkxPYg84ZAEspGIT/7RFErr/L//pXJoivDRFsFaGCMI0ywl9TiCNFJKtQt0ckJIBQLCTomwkCmByJSdOokWokbGVaJ1o0+z2pMsJr8pNDVnUM6rDEhnKGyoaoygkZSO///+SyoZdkqGRq1pNSak0y//1ZyFBUPNYZTW5+1JpSakyho5Gsv8yaw1pNSZYf///NkxPUe0ko8DMGGOdRgoNBRINKpd/4LKDTBMxWVFWqS0kxBTUUzLjEwMKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq//NkxPwja5H8AnmGtaqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq"
+    }
+  ],
+  "visualLab": {
+    "type": "consonant_map",
+    "title": "舌尖前平舌音 z / c / s 發音定位圖",
+    "subtitle": "平舌音舌尖一定要「平伸抵住或貼近上齒背／下齒背」，千祈唔好向上捲起！",
+    "items": [
+      {
+        "id": "c_z",
+        "label": "z（平舌不送氣）",
+        "pinyin": "zǎo 早 / zài 在",
+        "speak": "早",
+        "aspirated": false,
+        "zone": "舌尖前・齒背",
+        "color": "#0284c7",
+        "cantoneseContrast": "同粵語「早 zou2」聲母一樣！唔送氣，氣流由齒縫輕輕擠出。",
+        "desc": "舌尖平伸頂住上門牙背面，成阻後輕放開，唔噴氣。"
+      },
+      {
+        "id": "c_c",
+        "label": "c（平舌強送氣）",
+        "pinyin": "cài 菜 / cì 次",
+        "speak": "菜",
+        "aspirated": true,
+        "zone": "舌尖前・齒背",
+        "color": "#e11d48",
+        "cantoneseContrast": "同粵語「菜 coi3」聲母一樣！氣流強力衝出齒縫。港人易錯將「詞語 cí yǔ」讀成翹舌 ch。",
+        "desc": "舌尖同位置頂住上齒背，但要噴出強勁氣流！"
+      },
+      {
+        "id": "c_s",
+        "label": "s（平舌清擦音）",
+        "pinyin": "sān 三 / sì 四",
+        "speak": "四",
+        "aspirated": false,
+        "zone": "舌尖前・齒縫",
+        "color": "#10b981",
+        "cantoneseContrast": "同粵語「三 saam1」一樣！留意唔好咬舌尖（唔係英文 th），亦唔好捲舌。",
+        "desc": "舌尖靠近上門牙背面留出一條窄縫，氣流持續摩擦而出。"
+      },
+      {
+        "id": "c_zi",
+        "label": "整體認讀 zi / ci / si（舌尖前元音 -i）",
+        "pinyin": "zì 字 / cí 詞 / sī 思",
+        "speak": "自己",
+        "aspirated": false,
+        "zone": "舌尖前共鳴",
+        "color": "#6366f1",
+        "cantoneseContrast": "全港最常見錯誤！見「zi / ci / si」千祈唔好讀成「衣 i」音（唔係「之/自」讀 zi1）！後面個 -i 係舌尖延長音，讀完 z/c/s 聲帶震動延長就係！",
+        "desc": "保持發 z/c/s 嘅舌位唔郁，聲帶振動拉長發聲，口型扁平唔好笑到變「衣」。"
+      }
+    ]
+  },
+  "deepDive": [
+    {
+      "title": "一、重大陷阱：zi / ci / si 入面個「i」唔係讀「衣」！",
+      "tag": "核心原理",
+      "paragraphs": [
+        "好多香港人見到「四 sì」、「字 zì」、「次 cì」嘅拼音 si、zi、ci，就用英文或「衣 i」嘅思路去讀，結果「四 sì」讀成「細」或「思衣」，「字 zì」讀成「知」或「吱」。",
+        "其實 z、c、s 後面嘅 -i 喺語音學上叫「舌尖前元音 [ɿ]」，佢根本唔係「衣 [i]」！正確讀法好簡單：讀出「s——（嘶）」然後直接加聲調振聲帶，或者用粵語「思 si1 / 四 sei3」起步，將後面個尾音拉直扁平變成「嘶」，舌尖始終貼住牙齒背後，唔好縮返入面。"
+      ],
+      "examples": [
+        {
+          "hanzi": "自己",
+          "pinyin": "zì jǐ",
+          "note": "zì 係平舌延長音，非 zi1",
+          "speak": "自己"
+        },
+        {
+          "hanzi": "詞語",
+          "pinyin": "cí yǔ",
+          "note": "cí 送氣平舌延長",
+          "speak": "詞語"
+        },
+        {
+          "hanzi": "公司",
+          "pinyin": "gōng sī",
+          "note": "sī 保持平舌摩擦延長",
+          "speak": "公司"
+        }
+      ]
+    },
+    {
+      "title": "二、平舌音聲調與送氣辨別",
+      "tag": "對比訓練",
+      "paragraphs": [
+        "平舌音本身對香港人唔算難發（粵語有 z/c/s），難在好多人分唔清幾時用平舌（z/c/s）幾時用翹舌（zh/ch/sh），同埋成日將「c」同「s」撈亂（例如「參加 cān jiā」讀成「三家」，「掃除 sǎo chú」讀成「草除」）。"
+      ],
+      "examples": [
+        {
+          "hanzi": "參加",
+          "pinyin": "cān jiā",
+          "note": "c 要用力噴氣",
+          "speak": "參加"
+        },
+        {
+          "hanzi": "打掃",
+          "pinyin": "dǎ sǎo",
+          "note": "s 唔噴氣、只擦音",
+          "speak": "打掃"
+        }
+      ]
+    },
+    {
+      "title": "三、高頻平舌字「香港易讀錯清單」",
+      "tag": "避坑記憶",
+      "paragraphs": [
+        "記住呢批高頻平舌字（千祈唔好捲舌！）：四 (sì)、字 (zì)、自 (zì)、子 (zi)、再 (zài)、在 (zài)、早 (zǎo)、做 (zuò)、坐 (zuò)、錯 (cuò)、從 (cóng)、才 (cái)、菜 (cài)、三 (sān)、送 (sòng)、算 (suàn)、歲 (suì)。"
+      ],
+      "examples": [
+        {
+          "hanzi": "從前",
+          "pinyin": "cóng qián",
+          "note": "平舌送氣 cóng",
+          "speak": "從前"
+        },
+        {
+          "hanzi": "錯了",
+          "pinyin": "cuò le",
+          "note": "平舌送氣 cuò",
+          "speak": "錯了"
+        }
+      ]
+    }
+  ],
+  "contrastPairs": [
+    {
+      "a": {
+        "hanzi": "早",
+        "pinyin": "zǎo",
+        "speak": "早",
+        "tag": "z 不送氣"
+      },
+      "b": {
+        "hanzi": "草",
+        "pinyin": "cǎo",
+        "speak": "草",
+        "tag": "c 送氣"
+      },
+      "note": "早(z) vs 草(c) 送氣對比"
+    },
+    {
+      "a": {
+        "hanzi": "四",
+        "pinyin": "sì",
+        "speak": "四",
+        "tag": "s 擦音"
+      },
+      "b": {
+        "hanzi": "次",
+        "pinyin": "cì",
+        "speak": "次",
+        "tag": "c 送氣"
+      },
+      "note": "四(s) vs 次(c)"
+    },
+    {
+      "a": {
+        "hanzi": "三",
+        "pinyin": "sān",
+        "speak": "三",
+        "tag": "s 擦音"
+      },
+      "b": {
+        "hanzi": "餐",
+        "pinyin": "cān",
+        "speak": "餐",
+        "tag": "c 送氣"
+      },
+      "note": "三(s) vs 餐(c)"
+    },
+    {
+      "a": {
+        "hanzi": "在",
+        "pinyin": "zài",
+        "speak": "在",
+        "tag": "z"
+      },
+      "b": {
+        "hanzi": "菜",
+        "pinyin": "cài",
+        "speak": "菜",
+        "tag": "c"
+      },
+      "note": "在(z) vs 菜(c)"
+    },
+    {
+      "a": {
+        "hanzi": "座",
+        "pinyin": "zuò",
+        "speak": "座",
+        "tag": "z"
+      },
+      "b": {
+        "hanzi": "錯",
+        "pinyin": "cuò",
+        "speak": "錯",
+        "tag": "c"
+      },
+      "note": "座(z) vs 錯(c)"
+    },
+    {
+      "a": {
+        "hanzi": "字",
+        "pinyin": "zì",
+        "speak": "字",
+        "tag": "zi"
+      },
+      "b": {
+        "hanzi": "自",
+        "pinyin": "zì",
+        "speak": "自",
+        "tag": "zi"
+      },
+      "note": "同音字均為舌尖前音"
     }
   ]
 };

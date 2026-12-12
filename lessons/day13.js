@@ -92,6 +92,358 @@ window.CHINESE365_LESSONS['day13'] = {
         "audioPhrase": "data:audio/mpeg;base64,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uA6TY1qz7DFjCIrFU+wXWccNSPVC/ne7Q6ZhN0SZPDFBXg6FBOSPJkpIRk6NOHjZSI63mX4xsf8eg0kw0OS2Fm09bW4WbJGucLUDS3/1R6lEbhKHzLRVQaCwJh0m//NkxPgj6yqtlsmHLKfK7W5pZ0XaePsOjD3ldc6+LUvFv+syAKkAgF2jUni2jdUBrKKGhqoTDCvC5C3CyoxCy4tuUJohy6V0yKOolQVZPS5KZ5WJNehnO74yCb0cM/7LkqNuNUUAwuFsMyMZK7XjmQeGIMM5bF/6/6PUWMVfMxZhZRYhY4SMJzj+9P//0mTN//NkxOsfuZ6o/sPQqLqlEdyyuWqC4XuD9BZh6hLg2jVVDSDAAr6Oy3OAdR+pIv6OOVcQzpaoUM0j+b1Cnl3Edp1gHoMoRkPwVcNgTMYA+XjqKR1B1oI6KjNGZKSf63R0UmZU3LqSLGyLUloJr0qSJkiyReJAoTVB1upbPf/+2qqg6br0TAvrMED5ig0FgMol//NkxO8fyzqcXnjLJP//IiiRV4JB8mJC4ZCV3627uhXjkR0ZPLSANSPkxk4mdhAVdLYSRU1j8u+CWSTStDns3Z3ALEYwXSCF0R2DxI0DAidUjfBehdS1YNnYrXnmIxzlrb/52731qWgmaJrPceUkRWNhyrfoXISfbE02/x/JSlK02dgaNOVDzXFn0sp5JHrV//NkxPIgUlKYP09oAK4X+GWW7tdl0Z5j/O7+R1ub/uv+7KqjoSN9VMGYt0aA/Xcd/qOuWpus1I1rzlTP41Zx0kqZlNVnFqVY/q/2zzmeNX79vJ0LOf/Y/D+f/67es3e87////v/3Q5Urx2f5a5jax5l/f/////sorS6l3jvWv///n////2OA0mzSAMILj6lJ//NkxPM7O+pgKZjIABIiIhQoWYxihQokREKkTUyEKq5XK45idC3CFBqhckJgJ5DlEro262ta3zWtf61rr+1a1+LPmJ9qErlcrn0a3xa1resF6+fRrb/////ta1de1rW/xa2/81rb+ta11ir1Wp1DUNZQEd4hBX+LB3//iJ9MQU1FMy4xMDBVVVVVVVVVVVVV//NkxIkdejpQFcl4AFVVVVVVVVVMQU1FMy4xMDBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NkxHwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV"
       },
       "explain": "「飛 fēi」上齒輕觸下唇；「灰 huī」用舌根與圓唇 u 起音。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "nán",
+        "text": "男（男生）",
+        "type": "n 鼻音",
+        "speakWord": "男",
+        "speakPhrase": "男生",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "lán",
+        "text": "藍（藍色）",
+        "type": "l 邊音",
+        "speakWord": "藍",
+        "speakPhrase": "藍色",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「男 nán」氣流從鼻腔出；「藍 lán」氣流從舌兩旁出。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "lù",
+        "text": "路（馬路）",
+        "type": "l 邊音",
+        "speakWord": "路",
+        "speakPhrase": "馬路",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "nù",
+        "text": "怒（生氣）",
+        "type": "n 鼻音",
+        "speakWord": "怒",
+        "speakPhrase": "生氣",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「路 lù」無鼻音；「怒 nù」帶鼻音。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "fā",
+        "text": "發（出發）",
+        "type": "f 唇齒音",
+        "speakWord": "發",
+        "speakPhrase": "出發",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "huā",
+        "text": "花（鮮花）",
+        "type": "h 舌根音",
+        "speakWord": "花",
+        "speakPhrase": "鮮花",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「發 fā」要咬下唇；「花 huā」唔咬唇讀 huā。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "fēi",
+        "text": "飛（飛機）",
+        "type": "f 唇齒音",
+        "speakWord": "飛",
+        "speakPhrase": "飛機",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "huī",
+        "text": "灰（灰色）",
+        "type": "h 舌根音",
+        "speakWord": "灰",
+        "speakPhrase": "灰色",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「飛 fēi」唇齒摩擦；「灰 huī」舌根配合口 hu。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "fēn",
+        "text": "分（分數）",
+        "type": "f 唇齒音",
+        "speakWord": "分",
+        "speakPhrase": "分數",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "hūn",
+        "text": "昏（黃昏）",
+        "type": "h 舌根音",
+        "speakWord": "昏",
+        "speakPhrase": "黃昏",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「分 fēn」讀 f；「昏 hūn」讀 h。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "lǎo",
+        "text": "老（老師）",
+        "type": "l 邊音",
+        "speakWord": "老",
+        "speakPhrase": "老師",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "nǎo",
+        "text": "腦（頭腦）",
+        "type": "n 鼻音",
+        "speakWord": "腦",
+        "speakPhrase": "頭腦",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「老 lǎo」邊音；「腦 nǎo」鼻音。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "nǚ",
+        "text": "女（女士）",
+        "type": "n 鼻音",
+        "speakWord": "女",
+        "speakPhrase": "女士",
+        "audioWord": "",
+        "audioPhrase": "data:audio/mp3;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjU5LjI3LjEwMAAAAAAAAAAAAAAA//OEwAAAAAAAAAAAAEluZm8AAAAPAAAALQAAGhAADAwSEhcXHR0iIiIoKC4uMzM5OT4+PkRESUlPT1RUVFpaX19lZWpqcHBwdXV7e4CAhoaGi4uRkZeXnJyioqKnp62tsrK4uLi9vcPDyMjOztPT09nZ3t7k5Onp6e/v9PT6+v//AAAAAExhdmM1OS4zNwAAAAAAAAAAAAAAACQDwAAAAAAAABoQBI/dpAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//NkxAAX2DYcBGJMBBGChavmRgmTt6eTMCHFATHHInBAEAQcDlhQMYIBgMhhbzhwoCAnP5CCFThGfB9HqM1Ah4Y1HFA+f3w+Qh/LiMQCBd1+pQ0PjDhCSJsTse6sPrPnJR2oaFwws/KOLn7y6hqlYYGpxNWl+5UdM7YxiIcCSolNGqz95fKqvad0GEBOwUGm//NkxCMU2RpAFFhGnEuo+9x8DROccLRxwcfbOTGKOHAIcMGaTF+kdbKixlL6Gu66KE2KIUNf9WQbtD6+zTUpDE2zkKKScpRY9MttFLOP4YyKgoqQtG87c4GBHfOH06UIizKnBJtuFDag6euZIL/ulnL0hIypUogoUIGyIsR6DTzjAuREBUoQMJUtyt8wZDzu//NkxFIZAcI0CHmGDGzqhiFI3XFR7zj9irZBAgbOaGQIlQYaWdyFSpGtpke4P1Bkw/HhOaV97cj/TSF595bHHMLwHsW1UwgaCrhRLmMErDZgkARAdWQjlnhGcEwCSPNkxbaphKQjd0NLMh52cocpqeNzNT4QezTsZkO9H6EqyNRVKwxDnJ29NerN4CaSBNMQ//NkxHEXmTY4CnmGJDHoeRo5KgWWPSi5GZpQoERi2dwIhlBIpBV3UTPBXgzZPypZHqm6jYBBAGSLiLR6aRpFpcTyZAzYjJvcK2CN8pOJ1i5OCBRAoyaHhE8ZLamkXtOwcHkLF1FXqVYXErjZogIbAoDJgNgBmLKZyaM6C5jUkBGekYoZRxghmQEbGHWFGYbY//NkxJUbgZI4CHhGYFiFwmjEiEcMNgIQwYgaDA8ACMCMEEwPQIxIACHJDHkhFLINSHZuny3kLTbA9Q9R7U4hZY1wTgnCwn0PiMGvAiN5zkHCQGQoEo37pEw/3bN84gRN6o80ry/i3kvUDJNf019bzu+85WyJO9yOhA4HGU9Th92kI2Vkv/3rp/rKn9TndrKr//NkxKozm6JGMPPK+ZERyT1djqdPrXtZU8+9lU5CAIBDMgozjU84+4GsY//ESR5N21UWrlV7FgCTDYTTKdMTrZijRyGTUYvzXQ0DF04xGb5hUGoGFkxzKkwCDYw5AowjBAx4EQBAS05QB+bCkVRYJVgfCHsJx2UruGwkLSz+yzaLHYHOPSaPBfm4snyox2Fg//NkxF40s95dYuvQ3GT7pi+PT7puA3NDAyLt8kz7JAband6f1h4pvGZ838JaP7IQ0VTVpCMgoKArBwcvdx3//////////8velkKOPFwyC8GgqMICg0PA7D4KCOKGhR7+6r/4f+5up30+Jh7DgwI6IMNPofB5bOtlwfb0PK6YbJl2oQAl464teLdfpJguaAwh//NkxA4f+96dvtnK3O2+l8Dn94YClaXW/qKU6+3a89QfmugEkx59S+PFzpQ7voTqgRpc3+vRqjpNjAEjZmOF9kSdRbn0TuzIMbI0hHMJjA63//////6mpVxM4xQ4dgPFx4YQ6lar/9Mvz1vxdZhUrjCzsVlKRXdalZRMsNvdNChVQA8CHR9XuFiYNOYBqDI6//NkxBEg686cltoFHGZgUJkEFqgz+Vre7vljkQquR3CYcmzhhHE7PE6TDfCf//LuNBuEgBBQFAXIqBREFDLd7ebRBpYu/CVzf/y9V17rNQlf/Isj4ZLu/nd+f//////6vkuivm96nO6/zu/85/OpwM7s36SSEIxAgPvMoZpicP0BOSSNqSRuaIlQc1SQvRmD//NkxBAgC7rVvoLFhgNJUx8juRSUVdZpWpN3p+/7al8mz540IcNAoCEQJ4bWO8R0K3LBeMpvm2cbIc8looB6AgHqDVT3R1silOqsDWV6sfQlVRv////9rXVN216d2kCc36omhKlW3PKykZLqJZikTKVXLixZ1BCcBOUH7/QqeWhQGrAP6mxjAWhppGlKT6wF//NkxBIgafKslsvQnA62BpuH6IZ36cOu1Wo33kzWno3gI362vRvqS3zJr2z/h7+iwvzFYV5GkmsxkrRtblr8L8L+ddqEVjAUAK39/ne9faXaE1wv21QY46AiZJuW7+3JtJjxJpZJLBN4hiZSVOxTAgoDgYYOPbNZwkRs7kUwAbNoaRBOsh9zrEkitPaJRcet//NkxBMgs9K3FsvKnHwpEyEhC7cgZgicWSTN8voV3h/uOYbT9wGSLq7H///8f5ktdSHC+0pyqRz9jPG1b0Mc6NIrUUtTGIws1TGToxVVyrPU5il1bR3dH5jpf///vZtG2/r2dHE2ZV/vn6dMpNCW3p0b9p1PZAXjrlmKa6VAGtYaVAJlgD7lGCGyLF+JiHrJ//NkxBMeC7K6fsJEuHKNs3imayEMYTkmJn+KHFyZrqEm2Rk3zYX/X9Rz+Pou9rQHDKFQOIoHCXInLIZdy5zVDOYgGAgiivRSoiqZ1BXsboqupG3VFZv///+e16G/93ZFSn+3/VWs/pl7/+mHIOkGbdX0KiCVLJ2FcaT3lQo9t7kjuQEl9O2HWNVhSOU8+gAj//NkxB0cgfLKVsJGru5SW6hQ8onFRVgVgDISVCT//pf83DoKFxwcCqplmJb6Xc27xRiCghyST+Eq9lPMqmefw50FQ0EDv/9SNXMXic8I+uqSkY5T0yy4sl6J06CsRRkVnJKkJy6aAt2xOZiMQqKwR3lLp4Tjyj7LzVqVZ5NNqobgsvGhKihvadj2Wv2OQyK2//NkxC4c47rWXnmKryogiLVHdjUPs8uyjx4SEh5S3yuc8w0WEmixT0mZ3VqIym0fb////7f/8vf//LkRHrZCOtpGQ9S3JexXuZiiJBl+jBvdcwpoFV2aFAT/zc1VT8QXtQEYkvzUVO8tdw4F2tNK6XSid/Z2ZxLsKeLAVOZ0fszO/Q4NQzM4kSoADluV3t/v//NkxD0cEgK6fsCG3GsQGIBHE36DporJDCWCzjs1LbObUeVt/9LJKvuiwdF0JdUqt79s6SoNGRhtEidFBYA3ZWqoJqSaIx31uVX9Bph51C6STV+ooTO+njyUAhaASmkuCVQg6BzQHJz1pP361XM2SKkHzPhqLkPFDqat2Gea/egyoLafvkTHW60ilr0GA5UT//NkxE8c+hrKXsIGmiqolobTFAkHm//WV+ieEzw6tyEu6IVJi60kRzwC1ueHEytZK1VAFSt1ktyhJ6hiuEVCAfAIKgPgyY5PzxhhDwlLmFe/Uhw3ZeuFYZjEKAhDVuJ5HWOzdGRSiqlAQYpvZ84c+XKMZMBCcUYJZkMkw6FAfKBkYKFj8RKBmYR///3LSeVW//NkxF4boXayXnmGxsv+LlJkgRXC6bjBU6qNQ4GFADNasiEW+RdmaFCScTuGPjLcbmGL2wNxLWWWfuVDcAquc7OVvK0w3BCbJ9+lvp0P0OpEJrln4GKDj+zVuWn1jy9aakEHDt+GJXMgYdKYUcCoFNh3WEggm//9O/dnGgQR295SxUXDCgCtjVw4WcaDk4i8//NkxHIcqbaaXtGGqMoANt5kNX1J40gVHM0Z8AI6cAjCg4ZFIiv2syGikrYp+AmdnnqMJUgldZF7bFK7sapbTmMejMeJMIhW7GOiu3SnqykD0VIvFh8ESYCBkaLOWdF4qBT6B1H/6Bv0IKAoDoYUNPo0XHQoGRYqMoNbXuFWoewNVY3UhHv2rqhHR2mu+d5D//NkxIIcyYqVvtGKrA8E6pImYB5iDAUSkAKOQmBXpu1MuJqYe77557qNqmB1vHHQ4oQBn80e01HfPbR3yrsPMOMX4876tIGMeDaxw9j7BkmGb2//hQx7F3ERUMHUrXaWSNW03VCaQO8mks55RAwStel6gbtujVm4kvmCFOH0YgoJhxAXTRMMTgvilzqooIHe//NkxJEcqbaYfsvQREEh67RcyI49nTNKi3ycPmf4NkNJWiu5860ADgnfmbHlbEUwQNIJ6UbR7J96RX+f/////////////8pkj2aJ5nz/Mo9hGnnlb04TuiNCPLDrUdNBEVF9NdUoglua62ttJNu2QVttuG00mQgaDwJrKWRYcEztVct8JQctpENFnlvhHSRH//NkxKEdS6bNv0kYAtSQ1okIjpongh7mtnRI9lWk8czXAzFT7/O4DwlsV7IpiFscJQJd5lPy2NNnnUyeLdM7hTX8dgUEZ5nLIrGpwVr2J180ehDO9fyKPe+cERRp9vfVzmTHwvK32z9fW//////////WtN2v/ff///+by3pPnc7B///841XN80ef///5rB3a//NkxK40+/66X5h4A9mtYm4lJoc1498ax//v/yXvaJrcDGr53rX+P/2WntKrWXIJBHb6Avy26YCJYmeyTTSjYNSvFK1QwjoKGD3rXX4NWb8eQ86/bUrrs4mIv0FFc0+7cyFHWnErAa1ExoSfqkOSNEkSKHw7OkWDJgUjvCcLagQtTsUFDU4nVfD57MLM9dtL//NkxF00k+qdH5h4ANhRFatslppY6IY4MJXubxuvHo/iPW6C9n14j/bhfWKzRdQKUifWf/LAx9/H8O+6Vt9bpE3fzP8Xvi7+9P///fGXmI7ykb///fvf7/xjWc/Gs+TVKV+LruK4M87y8W0Ss9f/b7/+LY+q2/xv/////zzzwuTe6qoAL/w//uYSD4ZLTK2d//NkxA0gayrNlcVAAF9V6X+J/vlpuJqB8TFH4wVRYn6uqe7kPzShcsXiBchEEcBgMC5okCAgYOMgwXitBoeGavbu//MRSFi8Fi8tI0dQu7sQlS/jKhIuxr2W/NcGORQxD5Pe4IFKuKm7SXosXtDKFJohJsOKiacgwoNNdYD12fWfTbKrLLSFB9wrSpuimMVN//NkxA4gI17WTBGHdTXZmkdRjd7U3sdljBkerv3+isgukyg+CghyVu7wcetM5IWSGsIGc5VKQtzIRK/21mQfduFnxZupIMUeyFXyacvvYrGxVxaesg2W3vpzsJ6hjYd2SlMrc60Q8oL1TxjXBBw5CxCXUz4N1mPWXYF38wAM2PUP2a7brHiBbRd/6VAJkja6//NkxBAhCzLzHjBNZce/GjX2uVbEy+dVKdiFb6qvrsXd5tRRJL6+kxkaNSEMFUVuHoGm8YvtMWXLJn/601TvbRJOLxNTSlds2JKNYpE65LYStA29xyGM0SzFtblQ25vS/2Nb3sa/x4UzeIfsz+penR24RhmKrOZUF2kd6nnWu6T+KgmGeNt5yIDTMqk8MS1c//NkxA4cixr29GFHBsZo6AaNEVfmdt6hGdH6NOUl5WuGFeik+asMCMK9WW5cSBwpqNMZmalF0xEDiFbOj3bsb9DKS+nEY1ci6X8T6WRZbvT96fn0zKshf8upnB3hL0tbfn/l5ZCGEngcTJabzBVPoVVVCZdo8vvIgMJokGZg6Q8YRwSTxHVwrIqr/Y2qVgsE//NkxB4ccqb29AMGF22DAwxJJXAbuiRlGpXM4qrbWYccqxuNDMwgZWhTKqbR78jUrTamdYGf55nlndPkplvfMi5lPsk8vVj8SWFFThCi1D0VPvLklp++5PTpnDn/J/u6UWeGZ9broAZznUTzymqOpZWF+MUVM7wMhNGVhiUw4T0ianDZoholMYhHTliok3mW//NkxC8c6vbu8mGGtkIks6jpH4Zxz6IZlUh6NIvdf70wUmmbI3w0iVXVndzNfKU2BqpbSSzmfHwyGiCTi8OzKXM1KBkEjFi4hOvKIO3PlOn8wr7Ji6mZeIAAPNlDI7QbYaVQQTOVht+aKZFfSPZxJOzDNZuF1j2V1XOnrwFWDwEPRmPNkBORhDC1VECSG9IJ//NkxD4cQhrrHAmGHV/1yOFnC1Qs+H8ZGj7GLYe+jdjcuMnRQavmrgvA0uymeuHa2ZrWX/JI6zLnf/H/b/l/5a6mnrh4TAAHn2nyANMbr/0tHhukHpzksS9mCkrdBajDu+ba8r66xGMGVy7SOrmHOJaiY+NRnN1eknKmtonwVi4mK51mVL1DCDTOsXptRLsz//NkxFAbaWLfFGDM1f8byFvBArb+uRs+zA9zbv3+VJ1zXznW/+///+va1VqXV7ZFC1Wc/xUDDBIEzFM0DbSXDXgpTR0ITCMD0VEV3DLhrPSQeuYgWA1qeJOC9b7wMXVFV/oQin2F2/rdwph7hMJTLgVDPyTjwaET0KRU0qg8Gq4aLMOqKw6EgVIhNJVwlMKL//NkxGUc+Rbu9OmEqodUVWGq3Wnp21uWeVv10J+QMmaVJD7JhrGmBADMMhoDDQyXJDCgMRT+JC+ARL6/fjnda/lYyFlM/i0emmGtfDgKizeguLXHYOBQCV8uWPNrosPxRv+J95LOOgMPnWAgC2KEsisuRgyVcJY5LRL7HD2PICieJXLMyrrqtKPdp/vqgBLk//NkxHQcEULTFuPQVGyA0kFtV99kgBiur+Ut4CecPtqGQkl09FOaYGuF8jq9gQxIqnNpGIBM18picuuu8kBKTaBheDVQtGmZT8IWlV7C8afsBSjNX/67ImlaEVymAjgAqXW7TQiAjIgEU8k9T//X////jVF39qqhpPpAGlAt52r2FKiElizCKrEmDkwv1u+///NkxIYbMdrWVnpFEu/buxrW3gh2VUedciSZ1+4Z5uNd+2l9E9BIiRIWHNpIUUTDoo5OLuNkpRsGu5B7G3/7uvoiIVCiJ7j5ERJ29Lq6ThyIIA8YW05FDr5H/////1urLtUx21jdNYAvAFJJNYpDG+GjEUgtgFMCVPF+5xH2tebLklZPbTaTixdTvdi/166m//NkxJwcmjLWNsGE9iiFUFkkYurhs3SogLRQ25TWI3qCke2bVyZff///8pzr746QWbwlGiV0c7K9fGIlCZE0aryrXuSasUjW307v7GfDFrnjao/WaY8MlBuVz+AiUajDoLk9H2EcCXiGp9QTzwPu0bTZLx7OShK2YvtlXK2u1baoBjYaiQOnaxHNcKkyZCgl//NkxKwcghbVdnpGvkt4XNNZMmmJbgFbMzM15l/ef/zhmqn7toe11NTJnKiV1JoOFGEjx4b+gkeBQ0BWEDwVGgJYqNAX+sQuV1KQTGKKxKKBRZmeurcxkhdiTGFAAEkTDgUCHCQKnL6BCM2BI6Mw+rpQAINL4Yu/jsP/IJS7VV2tRaVyGU5RmbgWnis1PwFG//NkxL0g8j7M7npGvupX01mYVubKmsDgAOLGPNEwNaQXAI4oTUwQUFj5elxhGGEgSCFK1L11WUxliL6stdJoSqQGBIbFzk+nGhlKWJNXl6qjkqqqeK7VRxI0FBQm0ZYvfnNmc/h+bMyRo4kSMGdH0oun//////83+/pRSKrOhzLrVH0OFYqA6dGim2XChRN3//NkxLwvk76IBtGFqXXwlcM8BQIRBSBsDRIYeA4QDOjFExYCDCB5Uxsn4Q4R/Y7A0NTUdiE/GdRmJPDAb6PnFbkE2JmmiFPYhq3Ns5fKUtEUmYoyABQOFFwVVkjWjCEAlGyUaFMBiSwM9KI+plK7bWXVkjrrKnGFwA4aDtSLOi0oPASNxh1ndRNtdR11NSSb//NkxIAwU6pUAtILq2zmC0mpMcRxtbX6cosyrUpjSjHdEdVS78n0////9nvUsrC0I0chkEp3UVlIViiYmUoeF3iyQAQqcm/9WpG6WXv+1WAAb4KV43FW0coBmGgJFJIWKUddVQVlkPT2Vrea+PEYX0lYupcSP63r54bKwRW6IomtDlegzOLunEicz0/zBL8S//NkxEEos7pQVMvGvJTa4F1QLxjJdI+YH6sftr5uVpznKjZ4rITZy5ivzwzZhVqlrKqmmo0V1QhOFtVcy7YbZZBkPKmZK3xci4f//l/2kXl9/4cDOt5WFa2t4mAUth5wc145vSBgJCcU6n17jtpJCYGgOiF8kAJMRQUTpmZhuogRknq8xq8NIUSpw8TJkS5h//NkxCEfqUZUzHpedKVWSNikia2RmP1EKxCyaqI5YCReKsvyLPwvZ4Fien8nzyQ1qXbIqmFqc2dQrzOwJZZcoIsFTISNqsrYkSAZpI0DZoKg2AotezIlCC1FrNzP//apSGUFt254wkJVHlIBoA0IJEPQSA0GYi0RLxNSrdh3yjsKK9Ff7/VTKMlqavBqIGbK//NkxCUXyV5AEmGGfJJzSRFqqkKilOYQM4US1Koxyxx9gTOLdmwIVTA4+FnA61rmqPL7tgt2erinRt8rbFNCq+lbtvIvz3TVR1+DkBIRiUIz57SuWMOYTUK81Zhw4hCFyFs4mKcY/iiTIKgqNGA0VGg1EsN5UBTr4hEWs8p7sSyWWfWd4iyAiw11nVFXNhU6//NkxEgWiQY0KmBGfFToaERXhoGslO9Im+Is8InqDqoYsgkKR4C5IjQI1JWVgYIGCBBwg5KVqWf2iIsVpqvyqummmmpZYrREWS01Dlv5pammoclK0TLfTV////yqm1NNEywSVqHJQmiIslpqWf8Kq9VVNP9omWCStQ5ZsKq/6v9UlXb//////+03/+1MQU1F//NkxHAa6FWIDGJGBTMuMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV"
+      },
+      "optB": {
+        "pinyin": "lǚ",
+        "text": "旅（旅行）",
+        "type": "l 邊音",
+        "speakWord": "旅",
+        "speakPhrase": "旅行",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「女 nǚ」鼻音；「旅 lǚ」邊音。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "liú",
+        "text": "劉（姓劉）",
+        "type": "l 邊音",
+        "speakWord": "劉",
+        "speakPhrase": "姓劉",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "niú",
+        "text": "牛（牛奶）",
+        "type": "n 鼻音",
+        "speakWord": "牛",
+        "speakPhrase": "牛奶",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「劉 liú」邊音；「牛 niú」鼻音。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "fǎn",
+        "text": "反（相反）",
+        "type": "f 唇齒音",
+        "speakWord": "反",
+        "speakPhrase": "相反",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "huǎn",
+        "text": "緩（緩慢）",
+        "type": "h 舌根音",
+        "speakWord": "緩",
+        "speakPhrase": "緩慢",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「反 fǎn」咬唇讀 f；「緩 huǎn」不咬唇讀 hu。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "huò",
+        "text": "貨（貨物）",
+        "type": "h 舌根音",
+        "speakWord": "貨",
+        "speakPhrase": "貨物",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "fù",
+        "text": "富（豐富）",
+        "type": "f 唇齒音",
+        "speakWord": "富",
+        "speakPhrase": "豐富",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「貨 huò」讀 h；「富 fù」讀 f。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "nián",
+        "text": "年（今年）",
+        "type": "n 鼻音",
+        "speakWord": "年",
+        "speakPhrase": "今年",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "lián",
+        "text": "連（連續）",
+        "type": "l 邊音",
+        "speakWord": "連",
+        "speakPhrase": "連續",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「年 nián」鼻音；「連 lián」邊音。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "lǐ",
+        "text": "裡（裡面）",
+        "type": "l 邊音",
+        "speakWord": "裡",
+        "speakPhrase": "裡面",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "nǐ",
+        "text": "你（你們）",
+        "type": "n 鼻音",
+        "speakWord": "你",
+        "speakPhrase": "你們",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「裡 lǐ」邊音；「你 nǐ」鼻音，切忌混為一談。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "huǒ",
+        "text": "火（火車）",
+        "type": "h 舌根音",
+        "speakWord": "火",
+        "speakPhrase": "火車",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "fǒu",
+        "text": "否（是否）",
+        "type": "f 唇齒音",
+        "speakWord": "否",
+        "speakPhrase": "是否",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「火 huǒ」讀 h（非 f）；「否 fǒu」讀 f。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "lěng",
+        "text": "冷（好冷）",
+        "type": "l 邊音",
+        "speakWord": "冷",
+        "speakPhrase": "好冷",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "néng",
+        "text": "能（能夠）",
+        "type": "n 鼻音",
+        "speakWord": "能",
+        "speakPhrase": "能夠",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「冷 lěng」邊音；「能 néng」鼻音。"
+    },
+    {
+      "targetSide": "A",
+      "optA": {
+        "pinyin": "fàn",
+        "text": "飯（吃飯）",
+        "type": "f 唇齒音",
+        "speakWord": "飯",
+        "speakPhrase": "吃飯",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "huàn",
+        "text": "換（交換）",
+        "type": "h 舌根音",
+        "speakWord": "換",
+        "speakPhrase": "交換",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「飯 fàn」咬下唇；「換 huàn」舌根 h。"
+    },
+    {
+      "targetSide": "B",
+      "optA": {
+        "pinyin": "nán",
+        "text": "難（困難）",
+        "type": "n 鼻音",
+        "speakWord": "難",
+        "speakPhrase": "困難",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "optB": {
+        "pinyin": "lán",
+        "text": "攔（攔住）",
+        "type": "l 邊音",
+        "speakWord": "攔",
+        "speakPhrase": "攔住",
+        "audioWord": "",
+        "audioPhrase": ""
+      },
+      "explain": "「難 nán」鼻音；「攔 lán」邊音。"
     }
   ],
   "mouthGuide": {
@@ -212,6 +564,234 @@ window.CHINESE365_LESSONS['day13'] = {
       "hanzi": "女生去旅遊。",
       "note": "重點：練準「女 nǚ」與「旅 lǚ」兩組 ü 音。",
       "audio": "data:audio/mpeg;base64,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"
+    }
+  ],
+  "visualLab": {
+    "type": "consonant_map",
+    "title": "易混聲母專項：鼻邊音 (n/l) 與 唇齒喉音 (f/h)",
+    "subtitle": "香港近年「懶音」重災區！分清「氣流經鼻腔 (n)」定「兩旁口腔 (l)」，同埋「上齒咬下唇 (f)」定「喉部摩擦 (h)」。",
+    "items": [
+      {
+        "id": "c_n",
+        "label": "n（鼻音・氣流從鼻出）",
+        "pinyin": "nán 男 / nǐ 你",
+        "speak": "男女",
+        "aspirated": false,
+        "zone": "鼻腔共鳴",
+        "color": "#0284c7",
+        "cantoneseContrast": "粵語近年好多港人將「你 nei5」讀成「李 lei5」，講普通話時千祈唔好帶埋呢個懶音！「男 nán」同「藍 lán」必須分清！",
+        "desc": "舌尖頂實上齒齦，軟顎下垂，氣流全部經鼻腔出來（捏住鼻會發唔出聲）。"
+      },
+      {
+        "id": "c_l",
+        "label": "l（邊音・氣流從舌兩旁出）",
+        "pinyin": "lán 藍 / lǎo 老",
+        "speak": "藍色",
+        "aspirated": false,
+        "zone": "舌邊漏氣",
+        "color": "#10b981",
+        "cantoneseContrast": "發 l 時鼻腔完全關閉，氣流由舌頭左右兩側流出（捏住鼻依然完全發到聲）。",
+        "desc": "舌尖頂住上齒齦，氣流從舌邊兩側流出，完全無鼻音。"
+      },
+      {
+        "id": "c_f",
+        "label": "f（唇齒清擦音）",
+        "pinyin": "fā 發 / fēi 飛",
+        "speak": "出發",
+        "aspirated": false,
+        "zone": "上齒輕咬下唇",
+        "color": "#e11d48",
+        "cantoneseContrast": "粵語「飛 fei1、花 faa1」全部係 f；但留意「花 huā、婚 hūn、歡 huān、回 huí」喺普通話全部轉做 h（唔係 f）！",
+        "desc": "上排門牙輕輕接觸下嘴唇內緣，氣流由齒唇縫擦出。"
+      },
+      {
+        "id": "c_h",
+        "label": "h（舌根清擦音）",
+        "pinyin": "huā 花 / hē 喝",
+        "speak": "花園",
+        "aspirated": false,
+        "zone": "舌根・軟顎",
+        "color": "#f59e0b",
+        "cantoneseContrast": "超重要粵普對應！粵語讀 f- 配合口韻嘅字（花 faa1、火 fo2、貨 fo3、婚 fan1、歡 fun1、灰 fui1），喺普通話多數變做 hu-（huā, huǒ, huò, hūn, huān, huī）！",
+        "desc": "嘴唇唔好咬！舌根抬高靠近軟顎，氣流從喉部口腔摩擦而出。"
+      }
+    ]
+  },
+  "deepDive": [
+    {
+      "title": "一、一秒「捏鼻測試」根治 n / l 懶音",
+      "tag": "物理檢驗",
+      "paragraphs": [
+        "粵語懶音令好多人「你/李」、「男/藍」、「南/蘭」、「牛/劉」不分，講普通話時一旦將「牛奶 niú nǎi」讀成「劉來」，對方會完全聽唔明！",
+        "最有效嘅自我檢查法係「捏鼻測試」：輕輕捏住自己鼻樑下方，嘗試讀「nán（男）」——因為 n 係純鼻音，捏住鼻應該會發唔出聲、鼻翼有強烈震動感；再捏住鼻讀「lán（藍）」——氣流由舌兩旁出，應該完全唔受影響！每次練詞先捏鼻確認一次，好快改到。"
+      ],
+      "examples": [
+        {
+          "hanzi": "男女",
+          "pinyin": "nán nǚ",
+          "note": "雙 n 鼻音，感受鼻腔震動",
+          "speak": "男女"
+        },
+        {
+          "hanzi": "努力",
+          "pinyin": "nǔ lì",
+          "note": "先鼻 nǔ 後邊 lì",
+          "speak": "努力"
+        },
+        {
+          "hanzi": "年齡",
+          "pinyin": "nián líng",
+          "note": "先鼻 nián 後邊 líng",
+          "speak": "年齡"
+        }
+      ]
+    },
+    {
+      "title": "二、粵普「f ↔ h」大轉換：點解「花、火、婚、歡」唔讀 f？",
+      "tag": "粵普密碼",
+      "paragraphs": [
+        "呢個係香港人學普通話最驚喜嘅規律之一！古漢語「曉母合口（hu-）」演變到粵語時變成「f-」（例如：花 faa1、化 faa3、火 fo2、貨 fo3、婚 fan1、歡 fun1、灰 fui1、悔 fui3、寬 fun1），所以香港人好容易順口將「花園」讀成 fā yuán、將「歡迎」讀成 fān yíng！",
+        "記住口訣：**「粵語 f- 遇見普通話 uo/ua/ui/un/uan，十有八九變 hu-（或 ku-）！」**。例如：花 huā、火 huǒ、貨 huò、婚 hūn、歡 huān、灰 huī、寬 kuān、款 kuǎn。"
+      ],
+      "examples": [
+        {
+          "hanzi": "歡迎",
+          "pinyin": "huān yíng",
+          "note": "粵語 fun1 → 普通話 huān，切忌咬唇",
+          "speak": "歡迎"
+        },
+        {
+          "hanzi": "花園",
+          "pinyin": "huā yuán",
+          "note": "粵語 faa1 → 普通話 huā",
+          "speak": "花園"
+        },
+        {
+          "hanzi": "結婚",
+          "pinyin": "jié hūn",
+          "note": "粵語 fan1 → 普通話 hūn",
+          "speak": "結婚"
+        },
+        {
+          "hanzi": "火車",
+          "pinyin": "huǒ chē",
+          "note": "粵語 fo2 → 普通話 huǒ",
+          "speak": "火車"
+        }
+      ]
+    },
+    {
+      "title": "三、保留 f 聲母嘅安全名單",
+      "tag": "對比記憶",
+      "paragraphs": [
+        "咁邊啲字喺普通話仲係讀 f-？主要係古「輕唇音」（非敷奉母），粵語同樣讀 f- 但普通話唔跟 u 介音，例如：飛 fēi、非 fēi、肥 féi、風 fēng、發 fā、法 fǎ、反 fǎn、飯 fàn、房 fáng、放 fàng、分 fēn、福 fú、夫 fū、服 fú。"
+      ],
+      "examples": [
+        {
+          "hanzi": "飛機",
+          "pinyin": "fēi jī",
+          "note": "上齒輕咬下唇發 fēi",
+          "speak": "飛機"
+        },
+        {
+          "hanzi": "發放",
+          "pinyin": "fā fàng",
+          "note": "保持唇齒接觸",
+          "speak": "發放"
+        }
+      ]
+    }
+  ],
+  "contrastPairs": [
+    {
+      "a": {
+        "hanzi": "男女",
+        "pinyin": "nán nǚ",
+        "speak": "男女",
+        "tag": "n 鼻音"
+      },
+      "b": {
+        "hanzi": "藍綠",
+        "pinyin": "lán lǜ",
+        "speak": "藍綠",
+        "tag": "l 邊音"
+      },
+      "note": "n (鼻音) vs l (邊音)"
+    },
+    {
+      "a": {
+        "hanzi": "頭腦",
+        "pinyin": "tóu nǎo",
+        "speak": "頭腦",
+        "tag": "nǎo"
+      },
+      "b": {
+        "hanzi": "古老",
+        "pinyin": "gǔ lǎo",
+        "speak": "古老",
+        "tag": "lǎo"
+      },
+      "note": "腦(nǎo) vs 老(lǎo)"
+    },
+    {
+      "a": {
+        "hanzi": "發音",
+        "pinyin": "fā yīn",
+        "speak": "發音",
+        "tag": "f 唇齒"
+      },
+      "b": {
+        "hanzi": "花朵",
+        "pinyin": "huā duǒ",
+        "speak": "花朵",
+        "tag": "h 舌根"
+      },
+      "note": "發(fā) vs 花(huā)"
+    },
+    {
+      "a": {
+        "hanzi": "飛機",
+        "pinyin": "fēi jī",
+        "speak": "飛機",
+        "tag": "fēi"
+      },
+      "b": {
+        "hanzi": "灰塵",
+        "pinyin": "huī chén",
+        "speak": "灰塵",
+        "tag": "huī"
+      },
+      "note": "飛(fēi) vs 灰(huī)"
+    },
+    {
+      "a": {
+        "hanzi": "分開",
+        "pinyin": "fēn kāi",
+        "speak": "分開",
+        "tag": "fēn"
+      },
+      "b": {
+        "hanzi": "昏迷",
+        "pinyin": "hūn mí",
+        "speak": "昏迷",
+        "tag": "hūn"
+      },
+      "note": "分(fēn) vs 昏(hūn)"
+    },
+    {
+      "a": {
+        "hanzi": "反對",
+        "pinyin": "fǎn duì",
+        "speak": "反對",
+        "tag": "fǎn"
+      },
+      "b": {
+        "hanzi": "緩慢",
+        "pinyin": "huǎn màn",
+        "speak": "緩慢",
+        "tag": "huǎn"
+      },
+      "note": "反(fǎn) vs 緩(huǎn)"
     }
   ]
 };
